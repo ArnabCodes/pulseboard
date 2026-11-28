@@ -1,123 +1,119 @@
 {
-  "generated_at": "2026-11-28T04:04:25Z",
+  "generated_at": "2026-11-28T19:03:35Z",
   "stories": [
     {
-      "id": "news-geopolitics-20261128-6a5c8660",
+      "id": "news-geopolitics-20261128-e341fdc3",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
-      "source": "The Hindu",
-      "readMin": 3,
+      "source": "CBC World",
+      "readMin": 2,
       "spectrum": "left",
-      "sourceUrl": "https://www.thehindu.com/news/national/war-and-peace-distinction-blurring-india-faces-continuous-state-of-contestation-cds/article71751530.ece",
-      "title": "War and peace distinction blurring, India faces continuous state of contestation: CDS",
-      "dek": "‘A nation’s military power is as good as its industrial power,’ said Chief of Defence Staff (CDS) General N.S.",
-      "content": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nThe View From India Looking at World Affairs from the Indian perspective.\n\nFirst Day First Show News and reviews from the world of cinema and streaming.\n\nToday's Cache Your download of the top 5 technology stories of the day.\n\nData Point Decoding the headlines with facts, figures, and numbers\n\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\n\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\n\nChief of Defence Staff of the Indian Armed Forces Gen. N. S. Raja Subramani. File | Photo Credit: AP\n\nThe distinction between war and peace is blurring, with nations facing a continuous state of contestation, Chief of Defence Staff (CDS) General N.S. Raja Subramani said on Friday (November 27, 2026), underscoring the need for India to strengthen its military capabilities across domains, including electronic and cognitive warfare.\n\nAddressing a lecture on the ‘Future of Warfare and India’s Preparedness to Conduct Multi-Domain Operations’ organised by the Vivekananda International Foundation (VIF) in New Delhi, Gen. Subramani said adversaries were subjecting India to cognitive warfare in an insidious manner. He said efforts were underway to modernise the electronic warfare architecture of the armed forces.\n\nWhile the nature of war remained fundamentally unchanged as a contest of political will, political objectives and human will, its character was evolving rapidly, driven predominantly by technology, he said. Technology was reshaping military architecture and accelerating the pace of decision-making, he added.\n\nDrawing lessons from recent conflicts, the CDS cited the Armenia-Azerbaijan war to highlight the growing role of drones and loitering munitions, the Israel-Hamas conflict to underline the importance of surprise and deception, and the US-Israel-Iran conflict for the increasing significance of long-range strikes and artificial intelligence-enabled decision-making.\n\nEmphasising the link between military and industrial capabilities, he said, “A nation’s military power is as good as its industrial power.”\n\nReflecting on the lessons of Operation Sindoor, Gen. Subramani described its second phase as an excellent example of joint, integrated and multi-domain operations. He asserted that India had control over the escalation matrix and escalation dominance during the operation, which resulted in a “decisive victory” for the country.\n\nHe highlighted the importance of political-military coordination, intelligence, joint planning and integration among the three Services. The operation demonstrated the effectiveness of precise, intelligence-led strikes by the Army and the Navy without collateral damage, besides the successful employment of indigenous long-range strike capabilities such as BrahMos, he said.",
-      "image": "https://th-i.thgim.com/public/incoming/hiqe3i/article71752360.ece/alternates/LANDSCAPE_1200/India_Disaster_Relief_Exercise_66726.jpg",
-      "gallery": [],
+      "sourceUrl": "https://www.cbc.ca/news/world/israeli-strike-killed-two-msf-staff-9.7440201?cmp=rss",
+      "title": "Israeli strike kills 2 staff outside Gaza medical clinic, MSF says",
+      "dek": "Medical charity Médecins Sans Frontières has voiced outrage after an Israeli strike killed two of its staff outside a medical clinic in Gaza ‌late on Friday.",
+      "content": "Two people killed in Israeli strike outside Gaza medical clinic\n\nMedical charity Médecins Sans Frontières (MSF) has voiced outrage after an Israeli strike killed two of its staff outside a medical clinic in Gaza ‌late on Friday.\n\n\"Our premises were clearly marked with MSF logos, and their location had been communicated to and was known by ​the Israeli military,\" it said. \"We call for ​accountability.\"\n\nIsrael's military confirmed the strike but alleged that the two MSF staff were \"terrorists posing as humanitarian ​workers.\"\n\nThe strike brings the total number ⁠of MSF staff ⁠killed in Gaza to ‌17, the medical group said in an overnight statement.\n\nMSF did not immediately respond to a request for comment on Israel's allegations about its staff ⁠who worked as watchmen.\n\nIsrael has repeatedly struck Gaza hospitals since the start of the three-year-old war in the territory, including the ‌main Nasser Hospital earlier this month. Its military claims this is because Hamas fighters were operating inside them and that parts of a Hamas tunnel network ​have been found running beneath them.\n\nWomen, children bearing the brunt of environmental damage to Gaza, says Oxfam\n\nMSF suspended some Gaza hospital work ⁠earlier this year over the presence of gunmen.\n\nHospitals are protected ⁠sites under international law. Both attacking hospitals and their ⁠use ⁠for military purposes ​are typically considered breaches of the law.\n\nAlthough medical facilities can ​lose their protected ⁠status under certain conditions, rights groups say Israel has not shown sufficient evidence in many cases to justify its attacks on them during the war.",
+      "image": "https://i.cbc.ca/ais/3bba6824-e87e-4e4a-a52c-67b36754c070,1795856852903/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C308%2C5500%2C3093%29%3BResize%3D620",
+      "gallery": [
+        "https://i.cbc.ca/ais/c6a049fa-ce9f-42b7-9175-cd90caa8a1e3,1795881744870/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C285%2C5472%2C3078%29%3BResize%3D620",
+        "https://i.cbc.ca/ais/6862664b-7991-4bb0-8f04-4776790d4c45,1795622568639/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
+      ],
       "saved": false,
-      "author": "Saurabh Trivedi"
+      "alsoCoveredBy": [
+        {
+          "outlet": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
     },
     {
-      "id": "news-geopolitics-20261128-7cd11e3f",
+      "id": "news-geopolitics-20261128-9bdb5fff",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
       "source": "The Guardian",
-      "readMin": 2,
+      "readMin": 3,
       "spectrum": "left",
-      "sourceUrl": "https://www.theguardian.com/world/2026/nov/26/gaza-ministry-schoolchildren-killed-this-month-israel-strikes",
-      "title": "Israeli strikes kill 16 schoolchildren so far this month, Gaza ministry says",
-      "dek": "Statement follows death of sisters, aged 15 and 13, in airstrike on residential apartment in Gaza City Israeli strikes have killed at least 16 schoolchildren in Gaza since the start of November, as yo…",
-      "content": "Palestinians mourn Mohammed Majed Abu Al-Awf, 47, his wife, Noura Ezzat Abu Al-Awf, 41, and their daughters, Yusra, 15, and Jana, 13, who were killed in an Israeli airstrike on their home in western Gaza City. Photograph: Mohammed M Skaik/JNA/Zuma Press Wire/Shutterstock View image in fullscreen Palestinians mourn Mohammed Majed Abu Al-Awf, 47, his wife, Noura Ezzat Abu Al-Awf, 41, and their daughters, Yusra, 15, and Jana, 13, who were killed in an Israeli airstrike on their home in western Gaza City. Photograph: Mohammed M Skaik/JNA/Zuma Press Wire/Shutterstock Gaza Israeli strikes kill 16 schoolchildren so far this month, Gaza ministry says Statement follows death of sisters, aged 15 and 13, in airstrike on residential apartment in Gaza City\n\nIsraeli strikes have killed at least 16 schoolchildren in Gaza since the start of November, as young people across the territory face intensifying bombardment and a struggle to find food, clean water and shelter.\n\nOn Wednesday, Gaza’s ministry of education said: “Palestinian students had been targeted for the third time in less than 24 hours, in an escalation reflecting the continued Israeli violations against children in the Gaza Strip. The number of schoolchildren killed since the beginning of November has now risen to 16.”\n\nThe statement follows the death of two sisters, Yusra, 15, and Jana Mohammed Abu al-Ouf, 13, in the early hours of Wednesday in an airstrike targeting a residential apartment in western Gaza City.\n\nYusra was a pupil at Kafr Qasim school, while her sister Jana attended al-Manar private school.\n\nThe ministry added: “The girls’ father, Mohammed Majed Abu Al-Ouf, and their mother, Noura Ezzat Abu Al-Ouf, were also killed in the strike which injured several other Palestinians.” The father was a director of internal security services for Hamas in northern Gaza.\n\nEarlier this year, an independent UN inquiry found that Israel continued to commit genocide by deliberately targeting Palestinian children in Gaza.\n\nView image in fullscreen Palestinian children outside a residential block hit by Israeli strikes in Gaza City in 2025. Photograph: Ebrahim Hajjaj/Reuters On 6 November, Mohammed Nidal Barbakh, 15, was shot by Israeli forces in the Bir 19 area of al-Mawasi, Khan Younis, and later died from his injuries.\n\nHe was in the 10th grade at the Muscat school and dreamed of becoming a professional football player.",
-      "image": "https://i.guim.co.uk/img/media/fb6f93363b44e1d9e8b27377c45da23d0f007ce4/215_0_5200_4160/master/5200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4dc9a068c0f38189f1f9e384c5d9218e",
-      "gallery": [
-        {
-          "url": "https://i.guim.co.uk/img/media/0e900e34dca6529b888fff98667a417936f93bfa/0_0_6240_4378/master/6240.jpg?width=445&dpr=1&s=none&crop=none",
-          "alt": "Palestinian children outside a residential block hit by Israeli strikes in Gaza City in 2025. Photograph: Ebrahim Hajjaj/Reuters"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/8e0be5076b87263cff1e0045697805fa5eaf9a43/0_0_5526_4220/master/5526.jpg?width=445&dpr=1&s=none&crop=none",
-          "alt": "Palestinians transport the body of Ahmed Abu Daher, 12, outside al-Aqsa hospital in central Gaza Strip. Photograph: Abdel Kareem Hana/AP"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/794a74c5d9926376d73a02b35308f5a3360d67b9/0_0_4364_3020/master/4364.jpg?width=445&dpr=1&s=none&crop=none",
-          "alt": "Displaced Palestinians shelter in a destroyed school building in Khan Younis in 2024. Photograph: Hatem Khaled/Reuters"
-        }
-      ],
+      "sourceUrl": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+      "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+      "dek": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing…",
+      "content": "An MSF employee at the site of the strike. The charity said 17 of its staff members had now been killed by Israeli forces during the war in Gaza. Photograph: Omar Ashtawy/HL/Getty Images View image in fullscreen An MSF employee at the site of the strike. The charity said 17 of its staff members had now been killed by Israeli forces during the war in Gaza. Photograph: Omar Ashtawy/HL/Getty Images Gaza Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas\n\nIsraeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two of its staff members, the organisation has said.\n\nMSF said Israel had directly struck the clinic, despite the fact that its location was known to the Israeli military and that it was well marked with MSF logos. The organisation denounced the attack and said that with the deaths of the two security guards on Saturday, Israel had killed 17 of its staff members during the war in Gaza.\n\nThe head of the World Health Organization , Tedros Adhanom Ghebreyesus, condemned the bombing, saying: “Those risking their lives to save others must be protected, not attacked.”\n\nIn a post on X, Ghebreyesus also said: “Attacks on health facilities, health workers and humanitarian personnel in Gaza are outrageous and unacceptable … These attacks MUST STOP.”\n\nThe Israeli military claimed that the two men whom they killed, Ahmad Abou Hassira and Moaz Alitsbach, were members of Hamas’s military wing. It also added that the strike was “not directed at a hospital” and had caused no damage to the facility.\n\nThe Israeli military has often accused Hamas of embedding itself within civilian infrastructure, including hospitals. However, in 2024 the head of the international criminal court’s Palestine investigation said claims about the presence of Hamas fighters in Gaza’s hospitals had been “grossly exaggerated” .\n\nIsrael has killed Palestinian medical workers en masse since the start of the war in Gaza. According to the Palestinian Central Bureau of Statistics, at least 1,700 have been killed by Israeli attacks. Rights groups say the Israeli military has engaged in systematic destruction of civilian infrastructure, including medical infrastructure.\n\nThe UN has repeatedly called on Israel to stop its restrictions on the entry of supplies to allow Palestinians to prepare for the winter and begin to rebuild the destroyed strip.",
+      "image": "https://i.guim.co.uk/img/media/2b407f70dc48284cb361ed01b3cabb77ccda0da2/516_0_6827_5464/master/6827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8a11b2847946795d169bd98e55641922",
+      "gallery": [],
       "saved": false,
-      "author": "Seham Tantesh"
+      "author": "William Christou"
     },
     {
-      "id": "news-geopolitics-20261128-65f6baf8",
+      "id": "news-geopolitics-20261128-f55b7a68",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
       "source": "NY Post",
       "readMin": 2,
       "spectrum": "right",
-      "sourceUrl": "https://nypost.com/2026/11/27/world-news/iranian-state-media-releases-ai-video-showing-attacks-on-amazon-microsoft-spacex-headquarters/",
-      "title": "Iranian state media releases AI video threatening attacks on Amazon, Microsoft, SpaceX headquarters",
-      "dek": "The video singles out the companies for supporting the military campaign against Iran.",
-      "content": "Iranian state media released a chilling AI-generated video threatening attacks on the headquarters of Amazon, Microsoft and Elon Musk’s SpaceX.\n\nThe video, posted Thursday on Telegram by the Islamic Republic’s Mehr News agency, shows a terror group launching drone strikes on the tech giants as explosions and flames engulf their headquarters.\n\n“We won’t let the killers of our children off the hook,” the narrator declares in English.\n\n“We will not harm the American people,” the voice adds. “Consider this a warning.”\n\nThe video singles out the companies for supporting the war on Iran , which began in February.\n\n“The companies that took part in the attack on Iran will either pay reparations and repent or face destruction on the same scale,” the narrator says as images of burning buildings flash across the screen.\n\n“Repentance or destruction? The choice is yours, America,” the video finishes.\n\nThe Telegram post accompanying the video also condemned the February bombing of an elementary school in Minab , where a preliminary military investigation determined the US was responsible for a missile strike that killed 175 people, most of them children.\n\n“A stern warning to companies complicit in crimes against the Iranian people and the innocent children of Minab!” the post read.\n\n“From Amazon to Microsoft, companies that have secret collaborations with US and Israeli military units cannot escape accountability.”\n\nThe threats come as President Trump’s war effort faces an uncertain future.\n\nIn an exclusive Oval Office interview with The Post this week, Trump revealed the military campaign is funded through January and warned that Democrats could undermine the US effort if they take control of Congress.\n\n“I mean, if they do that, look their navy’s gone, their air force is gone, their anti-aircraft, everything’s gone. Their leaders are gone. I mean, if [Democrats] do that, they’ll just take a win and make it a loss.”\n\n“I don’t know how they could do that politically, because we have a win. We can put that war to bed anytime we want,” he added.",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150172534.jpg?quality=75&strip=all&w=1200",
+      "sourceUrl": "https://nypost.com/2026/11/28/world-news/us-military-repelled-suspected-iranian-drones-over-uk-raf-lakenheath-base/",
+      "title": "US military repelled suspected Iranian drones over UK airbase: report",
+      "dek": "The US military repelled a half dozen drones swarming Britain's RAF Lakenheath base earlier this month.",
+      "content": "The US military repelled a half dozen drones swarming Britain’s RAF Lakenheath base earlier this month, the Financial Times reported on Saturday, saying Iran was suspected of being linked to the incident.\n\nThe newspaper, citing people familiar with the matter, said the US deployed counter-drone technology to repel the unmanned aerial systems but that the drones were not retrieved by British or American personnel.\n\nAsked for comment on the report, a spokesperson for the UK’s Ministry of Defence told Reuters in an emailed statement: “Ministry of Defence Police and Suffolk Police worked closely with USAF Security Forces to respond to reports of unauthorized drone activity at RAF Lakenheath on 13 November and the situation was quickly resolved, with RAF Lakenheath returning to normal security and force protection measures.”\n\nThe White House and Pentagon did not immediately respond to requests for comment.\n\nIn the incident, US Air Force personnel at the base responded to “suspected unauthorized drone activity,” and an Air Force spokesperson said at the time that no personnel, aircraft or infrastructure were affected.\n\nIn a September incident at RAF Fairford, another British base used by the US Air Force, a threat linked to Iran prompted the removal of American B-1 bombers, President Trump said last month.\n\nTehran has rejected accusations of involvement in the Fairford incident or other malign activity in Britain, where the authorities have ​for years accused Iran of being involved in plots and attempted assassinations against dissidents and Israeli and Jewish targets.",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150249290.jpg?quality=75&strip=all&w=1200",
       "gallery": [
         {
-          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/11/iran-sent-disturbing-ai-video-150169773.jpg?w=1024",
-          "alt": "Iranian state media released an AI video threatening drone strikes on Microsoft, Amazon and SpaceX. Mehr News"
+          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/11/main-entrance-raf-lakenheath-airbase-148675186.jpg?w=1024",
+          "alt": "Vehicles sit outside the main entrance of RAF Lakenheath airbase in Lakenheath, England. REUTERS"
         },
         {
-          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/11/iran-sent-disturbing-ai-video-150169796.jpg?w=1024",
-          "alt": "The Telegram clip targets tech giants for supporting the war on Iran. Mehr News"
-        },
-        {
-          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/11/2026-u-s-president-donald-149959759.jpg?w=1024",
-          "alt": "President Trump alongside Vice President JD Vance and Secretary of State Marco Rubio, Nov. 20, 2026. ZUMAPRESS.com"
+          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/11/2025-glastonbury-england-lat-year-150248923.jpg?w=1024",
+          "alt": "Officials suspect Iran was linked to the drone incursion over the base on Nov. 13, 2026. Getty Images"
         }
       ],
       "saved": false,
-      "author": "Adam Silverstein"
+      "alsoCoveredBy": [
+        {
+          "outlet": "Times of Israel",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX19SUmNqWVg1cWU1eThLa1BxQUxlS2VXNjBRbU9nUUtpeTBFUmhFZDFmaFo0cFprdUE2YzUtMEFlUVJ1UG1kSnFKSnh3dDAyZFFpdWVYNE1BSjNkTXVKWWhGb1V0Wjd2dklueElWT2x5eU44X2dwdDBsX1NWTGJEdGFaZF8zR1A0Y1REdDFkN3R2RFJuMElIMFNvazFiRVRrT1dUVFRWRXfSAa4BQVVfeXFMTUtTcHNJQ0pLcERoXzlzcC1KcVp3WnVtM0NjYndobTJxeUdSQjVWRGNUV3B3X0tGcmpid3d3Z0tJSmx5Y0tCTDRWU2tlRTdUMklNSTRqN3J4a1JaN3JXVDQwRU04amtlRjJySHF1SWJQalhCazBSWC0xZkFobmdSdFdaNnFEdklnNk0zWFJ3QWhvT0hQNmtTOVdGRDY4SG9fYXBiaFRtUkF1T3ZKWUxB?oc=5"
+        }
+      ]
     },
     {
-      "id": "news-tech-20261128-1c19dac5",
+      "id": "news-tech-20261128-bbc07835",
       "edition": "morning",
       "featured": false,
       "category": "Tech & AI",
       "source": "The Verge",
       "readMin": 2,
       "spectrum": "",
-      "sourceUrl": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-      "dek": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck.",
-      "content": "The new promo drops Apple’s 13-incher to within $100 of its all-time low, easing the sting of recent price hikes.\n\nThe new promo drops Apple’s 13-incher to within $100 of its all-time low, easing the sting of recent price hikes.\n\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\n\nIf you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June , you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest price we’ve seen since the hike. If you want a larger display, Amazon and Best Buy are also taking $300 off the otherwise identical 15-inch model with 16GB of RAM and 512GB of storage, dropping it to $1,199.\n\nThe M5-equipped MacBook Air is a good middle ground if you need more power than the MacBook Neo — which, thanks to a $100 discount , is $599 — but don’t want to splurge on a MacBook Pro. Its faster chip, 16GB of RAM, and 512GB of storage make it better suited for multitasking and creative work in apps like Photoshop and Premiere. You also get a higher-resolution display, better speakers, a backlit keyboard that makes typing in the dark easier, and faster ports. Plus, its sharper webcam supports Apple’s Center Stage feature, which automatically adjusts the framing to keep you in view during video calls.\n\nOf course, the Air can’t match the performance or higher-end displays you can get with a MacBook Pro, whether you opt for an M5 model , the newer M5 Pro model with a PROLED XDR Display , or one of the M6-powered machines . A Pro may be worth the extra money if you regularly edit video or work on more demanding creative projects. But if you mostly need a laptop for work, browsing, and occasional photo or video editing, the M5 Air is more than capable.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0010.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "sourceUrl": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
+      "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
+      "dek": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera.",
+      "content": "The tiny keychain camera is a ton of fun to use, even if its photos are laughably bad.\n\nThe tiny keychain camera is a ton of fun to use, even if its photos are laughably bad.\n\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\n\nWe wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera . As my colleague Andrew Liszewski pointed out in his review , the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that he kept using it anyway. That makes it a great gift for anyone who loves cute gadgets, especially now that it’s on sale at Amazon and B&H Photo for an all-time low of $29.74 (about $5 off).\n\nThe Charmera is small enough to carry on your keys and comes in a blind box, so you won’t know which of the six retro designs or the rarer transparent version you’re getting until you open it. It’s a simple point-and-shoot with a tiny LCD screen, and its 1,440x1,080-pixel photos often look fuzzy and washed out. Some of the built-in effects can make the results more interesting, though. Liszewski had some fun with the black-and-white mode and found that the red, blue, yellow, and gray pixel filters could produce bolder two-tone images. Video and audio quality are poor, too, and you can’t adjust much to improve them. Still, for a $30 keychain, it offers a surprising amount to play with.\n\nThe Charmera isn’t something you’d want to rely on for an important occasion, but it can be fun to experiment with. Liszewski found that even though most pictures weren’t worth keeping, he’d occasionally get one interesting enough to share. That makes it a fun stocking stuffer for someone who loves cute, unusual gadgets.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/kodak_charmera1.jpg?quality=90&strip=all&crop=0%2C10.740836125969%2C100%2C78.518327748063&w=1200",
       "gallery": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0008.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/kodakcharmera.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
         {
-          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_BLACK_FRIDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-          "alt": "The absolute best Black Friday deals you can still get"
+          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
+          "alt": "Almost every great Black Friday deal is still happening this weekend"
         },
         {
-          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24662269/DSCF0790_Enhanced_NR_2.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-          "alt": "We found 60-odd Black Friday deals we love for $100 or less"
+          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nimble-sharepower-charger.png?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
+          "alt": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now"
         }
       ],
       "saved": false,
       "author": "Sheena Vasani"
     },
     {
-      "id": "news-quantum-20261128-bb048713",
+      "id": "news-quantum-20261128-3385ccf4",
       "edition": "morning",
       "featured": false,
       "category": "Quantum & Physics",
       "source": "ScienceDaily Physics",
-      "readMin": 3,
+      "readMin": 2,
       "spectrum": "",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261111005855.htm",
-      "title": "Tiny flaws in diamonds could unlock a quantum computing revolution",
-      "dek": "Scientists have discovered a faster way to identify diamond-based materials that could power quantum computers and sensors at room temperature.",
-      "content": "A new computational technique could accelerate the search for diamond materials capable of powering future quantum computers and highly sensitive sensors. Developed by a researcher at the U.S. Department of Energy's (DOE) Princeton Plasma Physics Laboratory (PPPL), the method makes it much easier to identify promising materials for quantum technology, potentially opening the door to advances across many areas of science.\n\nThe approach has already revealed new candidates for quantum computing and sensing applications. The findings were recently published in ACS Central Science and have attracted attention from other researchers in the field.\n\nOne of the biggest challenges in developing quantum technology is finding materials that can maintain delicate quantum states under practical conditions. Many candidates require extremely low temperatures to function reliably. Diamond materials stand out because certain quantum properties can remain useful even at room temperature.\n\nThis capability could help advance technologies that are important to national research priorities and the development of next-generation computing. Quantum sensors promise levels of sensitivity and precision beyond those of conventional instruments, while quantum computers could eventually solve certain extraordinarily complex problems much faster than today's most powerful supercomputers.\n\nWhy Imperfect Diamonds Could Be the Key to Quantum Computing\n\nAlthough diamonds are made of carbon atoms, a flawless diamond crystal is not enough to create a useful quantum computing system. The key lies in tiny irregularities within the crystal structure.\n\nThese imperfections, known as defects, can occur when a carbon atom is absent from its normal position, when another element replaces a carbon atom, or when both changes occur together. The atoms surrounding these defects can form qubits, the basic units used to store and process quantum information in quantum computers and sensors.\n\nFinding the most useful defects, however, has been difficult. Accurately modeling their quantum behavior traditionally requires enormous computational resources, making it challenging to evaluate large numbers of possible candidates.\n\nMark Martirez, a staff research scientist at PPPL, developed a way to dramatically reduce the complexity of these calculations. Instead of simulating a much larger diamond structure, he isolates a small region containing just 16 to 30 atoms around a defect.\n\nBy \"carving out\" this tiny atomic cluster and treating it like a separate molecule, Martirez can use powerful computational methods that chemists have spent decades refining. These established techniques make it possible to analyze the quantum properties of diamond defects much more efficiently without sacrificing the high level of accuracy needed for the calculations.",
-      "image": "https://www.sciencedaily.com/images/1920/pink-diamond.webp",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+      "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
+      "dek": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV.",
+      "content": "Ultraviolet (UV) light is already essential to a wide range of modern technologies. Beyond its natural presence in sunlight, it is used to disinfect surfaces, make biological materials fluoresce, and manufacture computer chips through a process called photolithography. In the future, microscopic sources of UV light built directly into photonic chips could enable smaller quantum computers, ultra-precise atomic clocks, and other advanced technologies.\n\nHowever, shrinking UV light sources to fit on a chip has presented a significant engineering challenge. Ultraviolet light rapidly loses power as it travels through optical waveguides, the tiny channels that carry light across a chip. This limitation has made it extremely difficult to develop compact UV sources with enough power for practical applications.\n\nNow, a Harvard-led research team has demonstrated a microscopic photonic device that produces approximately 120 times more UV power than previous comparable devices. The researchers, working in the laboratory of Marko Lončar, the Tiantsai Lin Professor of Electrical Engineering, achieved the breakthrough using a widely studied material called thin-film lithium niobate.\n\nPublished in Nature Communications , the findings establish lithium niobate as a promising platform for generating powerful ultraviolet light in compact devices while minimizing optical losses.\n\nRather than trying to deliver ultraviolet light directly through microscopic channels, the researchers designed a device that generates UV light from red light within the chip itself.\n\nThe approach relies on a process known as frequency upconversion. Inside the lithium niobate crystal, two photons of red light combine to produce a single ultraviolet photon with higher energy. Lithium niobate is particularly well suited to this process because of its exceptional ability to convert light from one frequency to another.\n\n\"Our group is perhaps best known for utilizing lithium niobate for photonic devices that operate at longer, infrared wavelengths -- closer to the realm of telecommunications signals,\" Lončar said.\n\nHowever, the team found that this transparent crystalline material, which has become increasingly important in integrated photonics, can also support light sources and guide light at much shorter wavelengths, including those in the ultraviolet range.\n\n\"When people think about [thin-film lithium niobate], they don't think of it as a UV material, but we show that it is,\" said co-first author Kees Franken, former research fellow in the Lončar lab. \"We also show that there are some other nonlinear effects happening that we don't fully understand yet.\"",
+      "image": "https://www.sciencedaily.com/images/1920/sidewall-poled-lithium-niobate-device.webp",
       "gallery": [],
       "saved": false
     },
