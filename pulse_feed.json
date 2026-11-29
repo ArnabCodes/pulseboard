@@ -1,119 +1,111 @@
 {
-  "generated_at": "2026-11-28T19:03:35Z",
+  "generated_at": "2026-11-29T04:05:21Z",
   "stories": [
     {
-      "id": "news-geopolitics-20261128-e341fdc3",
+      "id": "news-geopolitics-20261129-9b8835d7",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
       "source": "CBC World",
       "readMin": 2,
       "spectrum": "left",
-      "sourceUrl": "https://www.cbc.ca/news/world/israeli-strike-killed-two-msf-staff-9.7440201?cmp=rss",
-      "title": "Israeli strike kills 2 staff outside Gaza medical clinic, MSF says",
-      "dek": "Medical charity Médecins Sans Frontières has voiced outrage after an Israeli strike killed two of its staff outside a medical clinic in Gaza ‌late on Friday.",
-      "content": "Two people killed in Israeli strike outside Gaza medical clinic\n\nMedical charity Médecins Sans Frontières (MSF) has voiced outrage after an Israeli strike killed two of its staff outside a medical clinic in Gaza ‌late on Friday.\n\n\"Our premises were clearly marked with MSF logos, and their location had been communicated to and was known by ​the Israeli military,\" it said. \"We call for ​accountability.\"\n\nIsrael's military confirmed the strike but alleged that the two MSF staff were \"terrorists posing as humanitarian ​workers.\"\n\nThe strike brings the total number ⁠of MSF staff ⁠killed in Gaza to ‌17, the medical group said in an overnight statement.\n\nMSF did not immediately respond to a request for comment on Israel's allegations about its staff ⁠who worked as watchmen.\n\nIsrael has repeatedly struck Gaza hospitals since the start of the three-year-old war in the territory, including the ‌main Nasser Hospital earlier this month. Its military claims this is because Hamas fighters were operating inside them and that parts of a Hamas tunnel network ​have been found running beneath them.\n\nWomen, children bearing the brunt of environmental damage to Gaza, says Oxfam\n\nMSF suspended some Gaza hospital work ⁠earlier this year over the presence of gunmen.\n\nHospitals are protected ⁠sites under international law. Both attacking hospitals and their ⁠use ⁠for military purposes ​are typically considered breaches of the law.\n\nAlthough medical facilities can ​lose their protected ⁠status under certain conditions, rights groups say Israel has not shown sufficient evidence in many cases to justify its attacks on them during the war.",
-      "image": "https://i.cbc.ca/ais/3bba6824-e87e-4e4a-a52c-67b36754c070,1795856852903/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C308%2C5500%2C3093%29%3BResize%3D620",
-      "gallery": [
-        "https://i.cbc.ca/ais/c6a049fa-ce9f-42b7-9175-cd90caa8a1e3,1795881744870/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C285%2C5472%2C3078%29%3BResize%3D620",
-        "https://i.cbc.ca/ais/6862664b-7991-4bb0-8f04-4776790d4c45,1795622568639/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
-      ],
-      "saved": false,
-      "alsoCoveredBy": [
-        {
-          "outlet": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
+      "sourceUrl": "https://www.cbc.ca/news/world/netanyahu-eisenkot-israel-unity-government-9.7440662?cmp=rss",
+      "title": "At risk of losing power, Israel's Netanyahu offers to form unity government with rival",
+      "dek": "Israeli Prime ‌Minister Benjamin Netanyahu said on Saturday he would be willing to temporarily relinquish power in a unity government led first by Gadi Eisenkot, the latest sign that the former ​milit…",
+      "content": "Israeli Prime ‌Minister Benjamin Netanyahu, right, said on Saturday he would be willing to temporarily relinquish power in a unity government led first by former military chief Gadi Eisenkot. (Ronen Zvulun/Reuters) Social Sharing Israeli Prime ‌Minister Benjamin Netanyahu said on Saturday he would be willing to temporarily relinquish power in a unity government led first by Gadi Eisenkot, the latest sign that the former ​military chief may be close to forming ​an opposition-backed coalition intent on ousting Netanyahu.\n\nNetanyahu's announcement underscores the pressure Israel's longest-serving leader is under as Eisenkot wins ​support from potential partners that could allow him to ⁠form a coalition government.\n\nNetanyahu ⁠offered to go second in ‌a rotation agreement with Eisenkot in a proposed unity government deal between their two parties.\n\nIsrael's president tapped Eisenkot to try to form a government after an inconclusive Oct. 27 election ⁠that left neither him nor Netanyahu with a clear path to power.\n\nEisenkot has until Dec. 6 to form a government, with the possibility of ‌a 14-day extension.\n\nThis week, Eisenkot signed coalition deals with the Democrats — a left-wing party — and the right-wing Yisrael Beiteinu party, whose support could bring him closer to a majority.\n\nNetanyahu said ​in a statement that he should lead the Israeli government but \"given the magnitude of ⁠the existential threat and the possibility that a government could be formed that ⁠isn’t able to deal with this danger,\" his \"responsibility as a leader\" ⁠required ⁠he \"put everything aside.\"\n\nIn ​response, Eisenkot said in a statement that for weeks his Yashar party's negotiating ​team had been \"trying ⁠to conduct a real, sincere, and accelerated negotiation\" with Netanyahu's Likud party but faced \"refusal and evasion.\"\n\nHe invited Netanyahu for what he called serious negotiations \"on the core lines and policy issues\" with Yashar's team.",
+      "image": "https://i.cbc.ca/ais/54889fd7-560c-4fe7-bc2b-c1ebf24b2650,1795905215924/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3BResize%3D620",
+      "gallery": [],
+      "saved": false
     },
     {
-      "id": "news-geopolitics-20261128-9bdb5fff",
+      "id": "news-geopolitics-20261129-485c239c",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
       "source": "The Guardian",
       "readMin": 3,
       "spectrum": "left",
-      "sourceUrl": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
-      "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-      "dek": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing…",
-      "content": "An MSF employee at the site of the strike. The charity said 17 of its staff members had now been killed by Israeli forces during the war in Gaza. Photograph: Omar Ashtawy/HL/Getty Images View image in fullscreen An MSF employee at the site of the strike. The charity said 17 of its staff members had now been killed by Israeli forces during the war in Gaza. Photograph: Omar Ashtawy/HL/Getty Images Gaza Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas\n\nIsraeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two of its staff members, the organisation has said.\n\nMSF said Israel had directly struck the clinic, despite the fact that its location was known to the Israeli military and that it was well marked with MSF logos. The organisation denounced the attack and said that with the deaths of the two security guards on Saturday, Israel had killed 17 of its staff members during the war in Gaza.\n\nThe head of the World Health Organization , Tedros Adhanom Ghebreyesus, condemned the bombing, saying: “Those risking their lives to save others must be protected, not attacked.”\n\nIn a post on X, Ghebreyesus also said: “Attacks on health facilities, health workers and humanitarian personnel in Gaza are outrageous and unacceptable … These attacks MUST STOP.”\n\nThe Israeli military claimed that the two men whom they killed, Ahmad Abou Hassira and Moaz Alitsbach, were members of Hamas’s military wing. It also added that the strike was “not directed at a hospital” and had caused no damage to the facility.\n\nThe Israeli military has often accused Hamas of embedding itself within civilian infrastructure, including hospitals. However, in 2024 the head of the international criminal court’s Palestine investigation said claims about the presence of Hamas fighters in Gaza’s hospitals had been “grossly exaggerated” .\n\nIsrael has killed Palestinian medical workers en masse since the start of the war in Gaza. According to the Palestinian Central Bureau of Statistics, at least 1,700 have been killed by Israeli attacks. Rights groups say the Israeli military has engaged in systematic destruction of civilian infrastructure, including medical infrastructure.\n\nThe UN has repeatedly called on Israel to stop its restrictions on the entry of supplies to allow Palestinians to prepare for the winter and begin to rebuild the destroyed strip.",
-      "image": "https://i.guim.co.uk/img/media/2b407f70dc48284cb361ed01b3cabb77ccda0da2/516_0_6827_5464/master/6827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8a11b2847946795d169bd98e55641922",
-      "gallery": [],
+      "sourceUrl": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+      "dek": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palest…",
+      "content": "Francesca Albanese had to deliver a keynote lecture to the University of Costa Rica remotely while detained at San José airport. Photograph: Jordi Ruiz Cirera/The Guardian View image in fullscreen Francesca Albanese had to deliver a keynote lecture to the University of Costa Rica remotely while detained at San José airport. Photograph: Jordi Ruiz Cirera/The Guardian Costa Rica Costa Rica bars UN rapporteur on Palestinian territories from entering the country Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’\n\nCosta Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief.\n\nAlbanese, an Italian national, went to Costa Rica to receive an honorary doctorate from the University of Costa Rica. She was stopped at the airport in San José on Thursday and not allowed to enter the country, and was only transferred to a hotel on Saturday, shortly before her departure for Mexico.\n\nThe UN human rights office said that Albanese had been stopped from entering the country on “national security grounds”. Costa Rica’s migration office said its decision had been made after she was the subject of an “alert” over alleged ties to terrorism.\n\nView image in fullscreen A protester outside Costa Rica’s embassy demonstrates against the decision to bar Francesca Albanese from entering the country. Photograph: Luis Cortés/Reuters The UN high commissioner for human rights, Volker Türk, said he was “deeply concerned” by the decision to deny Albanese entry. “This is difficult to reconcile with Costa Rica’s longstanding commitment to human rights,” he said.\n\nAlbanese shared a picture on X of her suitcase by an airport bench, where she was meant to stay the night. “Second night in the airport. Guarded by security at every step. Uncomfortable chairs. Noise. Bright light,” she posted.\n\nAlbanese, who acts as an independent expert appointed by the UN human rights council, has been outspoken on Israeli abuses in Gaza and the West Bank . She has drawn ire from Israel and its allies for being one of the first, most prominent officials to accuse Israel of committing genocide in Gaza – which Israel denies.\n\nThe US placed sanctions on Albanese and revoked her visa for her work on Palestine in the summer of 2025, cutting her off from the global financial system. The sanctions make daily life a struggle for Albanese, who has no access to western banks or credit cards.",
+      "image": "https://i.guim.co.uk/img/media/5693a644ba2b520ca5cc7047ae682c4f6b0cb6b8/738_893_4235_3388/master/4235.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9178d41bd6c362b5b0b4f3568f6028d9",
+      "gallery": [
+        {
+          "url": "https://i.guim.co.uk/img/media/f583cc8da90f92376b869aeab386334fa9866124/543_0_5413_4333/master/5413.jpg?width=445&dpr=1&s=none&crop=none",
+          "alt": "A protester outside Costa Rica’s embassy demonstrates against the decision to bar Francesca Albanese from entering the country. Photograph: Luis Cortés/Reuters"
+        }
+      ],
       "saved": false,
-      "author": "William Christou"
+      "author": "William Christou",
+      "alsoCoveredBy": [
+        {
+          "outlet": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss"
+        }
+      ]
     },
     {
-      "id": "news-geopolitics-20261128-f55b7a68",
+      "id": "news-geopolitics-20261129-a0abc7af",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
       "source": "NY Post",
       "readMin": 2,
       "spectrum": "right",
-      "sourceUrl": "https://nypost.com/2026/11/28/world-news/us-military-repelled-suspected-iranian-drones-over-uk-raf-lakenheath-base/",
-      "title": "US military repelled suspected Iranian drones over UK airbase: report",
-      "dek": "The US military repelled a half dozen drones swarming Britain's RAF Lakenheath base earlier this month.",
-      "content": "The US military repelled a half dozen drones swarming Britain’s RAF Lakenheath base earlier this month, the Financial Times reported on Saturday, saying Iran was suspected of being linked to the incident.\n\nThe newspaper, citing people familiar with the matter, said the US deployed counter-drone technology to repel the unmanned aerial systems but that the drones were not retrieved by British or American personnel.\n\nAsked for comment on the report, a spokesperson for the UK’s Ministry of Defence told Reuters in an emailed statement: “Ministry of Defence Police and Suffolk Police worked closely with USAF Security Forces to respond to reports of unauthorized drone activity at RAF Lakenheath on 13 November and the situation was quickly resolved, with RAF Lakenheath returning to normal security and force protection measures.”\n\nThe White House and Pentagon did not immediately respond to requests for comment.\n\nIn the incident, US Air Force personnel at the base responded to “suspected unauthorized drone activity,” and an Air Force spokesperson said at the time that no personnel, aircraft or infrastructure were affected.\n\nIn a September incident at RAF Fairford, another British base used by the US Air Force, a threat linked to Iran prompted the removal of American B-1 bombers, President Trump said last month.\n\nTehran has rejected accusations of involvement in the Fairford incident or other malign activity in Britain, where the authorities have ​for years accused Iran of being involved in plots and attempted assassinations against dissidents and Israeli and Jewish targets.",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150249290.jpg?quality=75&strip=all&w=1200",
+      "sourceUrl": "https://nypost.com/2026/11/28/world-news/iran-warns-iraq-against-cooperating-with-trump-as-us-naval-blockade-hurts-oil-exports/",
+      "title": "Iran warns Iraq against siding with Trump as US tightens economic chokehold",
+      "dek": "Iran warned neighboring Iraq against cooperating with President Trump’s crackdown on cross-border smuggling as the US naval blockade chokes Tehran’s oil exports and Iranian military officials say they…",
+      "content": "A top adviser to Iran’s Supreme Leader Mojtaba Khamenei is telling neighboring Iraq not to heed President Trump’s call to secure its border and cut off smuggling.\n\nMohammad Mokhber, an aide to Iran’s ultra-low-profile supreme leader, warned the Iraqi government: “We stood by you in difficult times, and now you must remain vigilant,” Al Arabiya reported. He also told the Iraqis not to become an instrument of Trump’s policies.\n\nWith the US naval blockade choking Iran’s maritime trade and preventing it from exporting more than $25 billion worth of crude oil, according to US Central Command, its nearly 1,000-mile land border with Iraq has become a critical economic lifeline.\n\nWashington is now seeking to squeeze Iran by land as well as by sea, pressing Baghdad to shut down smuggling routes and restrict cross-border commerce — leaving Iraq caught between the two powers.\n\nIraq shut two border crossings in its Kurdish region Thursday — one with Iran and another with Syria.\n\nTrump posted on the subject Friday, siding with Iraq’s new Prime Minister Ali al-Zaidi, who is flexing state control over oil-rich Kurdish territories after being sworn in last May. Trump praised al-Zaidi’s “efforts to assert state authority throughout Iraq, stop the smuggling of Iraqi oil, end corruption, and bring all weapons under the exclusive control of the state.”\n\n“We support Prime Minister al-Zaidi’s efforts to build a united, prosperous, and strong Iraq that makes its own political decisions,” Trump said. Iran-backed militias repeatedly fired on US bases in Iraq in March. The US completed its military withdrawal from Iraq in September after 23 years.\n\nIraqi state media reported Friday that crude oil exports outside of the state oil company would be considered “smuggling.”\n\nIran’s Islamic Revolutionary Guard Corps Navy said in a statement Friday that an oil tanker operating “in violation of regulations” struck a mine near Khasab Port, while a second tanker exploded and caught fire while on an “unauthorized route” east of the Strait of Hormuz.\n\nUS Central Command posted video Thursday of American forces disabling a commercial vessel in the Gulf of Oman, saying the crew had attempted to run the blockade after departing Bandar Abbas.\n\nIran is also threatening to break a US-imposed blockade of its ports, which continues to strangle its oil exports and fuel inflation.",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150263633.jpg?quality=75&strip=all&w=1200",
       "gallery": [
+        "https://nypost.com/wp-content/uploads/sites/2/2026/11/son-iranian-supreme-leader-ayatollah-150263361.jpg?w=1024",
+        "https://nypost.com/wp-content/uploads/sites/2/2026/11/united-states-president-donald-j-149809051.jpg?w=1024",
         {
-          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/11/main-entrance-raf-lakenheath-airbase-148675186.jpg?w=1024",
-          "alt": "Vehicles sit outside the main entrance of RAF Lakenheath airbase in Lakenheath, England. REUTERS"
-        },
-        {
-          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/11/2025-glastonbury-england-lat-year-150248923.jpg?w=1024",
-          "alt": "Officials suspect Iran was linked to the drone incursion over the base on Nov. 13, 2026. Getty Images"
+          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/11/iranian-traveler-walks-shalamcheh-border-150263367.jpg?w=1024",
+          "alt": "An Iranian traveler walks at the Shalamcheh border crossing between Iraq and Iran, Iraq, Monday, March 2, 2026. An adviser to Iran’s Supreme Leader urged Iraq not to become an instrument for Trump’s policies. REUTERS"
         }
       ],
       "saved": false,
-      "alsoCoveredBy": [
-        {
-          "outlet": "Times of Israel",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX19SUmNqWVg1cWU1eThLa1BxQUxlS2VXNjBRbU9nUUtpeTBFUmhFZDFmaFo0cFprdUE2YzUtMEFlUVJ1UG1kSnFKSnh3dDAyZFFpdWVYNE1BSjNkTXVKWWhGb1V0Wjd2dklueElWT2x5eU44X2dwdDBsX1NWTGJEdGFaZF8zR1A0Y1REdDFkN3R2RFJuMElIMFNvazFiRVRrT1dUVFRWRXfSAa4BQVVfeXFMTUtTcHNJQ0pLcERoXzlzcC1KcVp3WnVtM0NjYndobTJxeUdSQjVWRGNUV3B3X0tGcmpid3d3Z0tJSmx5Y0tCTDRWU2tlRTdUMklNSTRqN3J4a1JaN3JXVDQwRU04amtlRjJySHF1SWJQalhCazBSWC0xZkFobmdSdFdaNnFEdklnNk0zWFJ3QWhvT0hQNmtTOVdGRDY4SG9fYXBiaFRtUkF1T3ZKWUxB?oc=5"
-        }
-      ]
+      "author": "Geoff Earle"
     },
     {
-      "id": "news-tech-20261128-bbc07835",
+      "id": "news-tech-20261129-56da9ebc",
       "edition": "morning",
       "featured": false,
       "category": "Tech & AI",
       "source": "The Verge",
-      "readMin": 2,
+      "readMin": 3,
       "spectrum": "",
-      "sourceUrl": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-      "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
-      "dek": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera.",
-      "content": "The tiny keychain camera is a ton of fun to use, even if its photos are laughably bad.\n\nThe tiny keychain camera is a ton of fun to use, even if its photos are laughably bad.\n\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\n\nWe wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera . As my colleague Andrew Liszewski pointed out in his review , the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that he kept using it anyway. That makes it a great gift for anyone who loves cute gadgets, especially now that it’s on sale at Amazon and B&H Photo for an all-time low of $29.74 (about $5 off).\n\nThe Charmera is small enough to carry on your keys and comes in a blind box, so you won’t know which of the six retro designs or the rarer transparent version you’re getting until you open it. It’s a simple point-and-shoot with a tiny LCD screen, and its 1,440x1,080-pixel photos often look fuzzy and washed out. Some of the built-in effects can make the results more interesting, though. Liszewski had some fun with the black-and-white mode and found that the red, blue, yellow, and gray pixel filters could produce bolder two-tone images. Video and audio quality are poor, too, and you can’t adjust much to improve them. Still, for a $30 keychain, it offers a surprising amount to play with.\n\nThe Charmera isn’t something you’d want to rely on for an important occasion, but it can be fun to experiment with. Liszewski found that even though most pictures weren’t worth keeping, he’d occasionally get one interesting enough to share. That makes it a fun stocking stuffer for someone who loves cute, unusual gadgets.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/kodak_charmera1.jpg?quality=90&strip=all&crop=0%2C10.740836125969%2C100%2C78.518327748063&w=1200",
+      "sourceUrl": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "title": "Almost every great Black Friday deal is still available",
+      "dek": "Black Friday has passed, but that doesn’t mean you missed out.",
+      "content": "Many of our favorite products are still cheaper than ever today, but several deals are flagged to end Sunday.\n\nMany of our favorite products are still cheaper than ever today, but several deals are flagged to end Sunday.\n\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\n\nBlack Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, though there’s no guarantee of that happening.\n\nIn the run-up to the event yesterday, we sorted through thousands of deals to find the ones truly worth sharing, with an eye for the products and services we’ve tested here at The Verge . With prices up across multiple categories due to RAMageddon, some deals may not seem as big as in prior years. For example, Apple’s latest MacBook Air recently fell to its pre-price-hike level for the first time since July. That’s a good deal to us, and several other discounts are still taking a similar shape, even as we approach Cyber Monday.\n\nApple’s AirPods Pro 3 deliver the best noise cancellation and sound quality of any AirPods yet, along with a more comfortable, secure fit and improved water resistance. They also feature built-in heart rate tracking for workouts and support live translations for a handful of languages. Read our review .\n\nYou can get an ad-supported Disney Plus and Hulu bundle for $4.99 a month ($8 off) for an entire year. Both streaming services feature a deep catalog of new and classic TV shows and movies, including The Simpsons , Andor , Toy Story 5 , and The Fantastic Four: First Steps .\n\nAnker’s durable travel adapter delivers up to 100W of power and works in over 200 countries. It doesn’t support AC plugs, but it does offer a trio of USB-C ports and a nifty LCD display to keep tabs on the charge percentage.\n\nWith a 4.3-inch E Ink screen, the Xteink X4 is smaller and more pocketable than any Kindle and Kobo model currently available. It has some drawbacks — it’s limited to TXT and EPUB files — but it’s great for tinkering. It also has a magnetic mount so you can stick it to the back of MagSafe-ready phones.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "gallery": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/kodakcharmera.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
         {
-          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-          "alt": "Almost every great Black Friday deal is still happening this weekend"
+          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0145.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
+          "alt": "Hands holding the open case for the AirPods Pro 3 above multi-colored books on a wooden table."
         },
-        {
-          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nimble-sharepower-charger.png?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
-          "alt": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now"
-        }
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Anker-Universal-Charger-Lifestyle-Image.jpg?quality=90&strip=all&crop=16.708701134931%2C0%2C66.582597730139%2C100&w=2400",
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/xteink_x4_1.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400"
       ],
       "saved": false,
-      "author": "Sheena Vasani"
+      "author": "Cameron Faulkner"
     },
     {
-      "id": "news-quantum-20261128-3385ccf4",
+      "id": "news-quantum-20261129-bb048713",
       "edition": "morning",
       "featured": false,
       "category": "Quantum & Physics",
       "source": "ScienceDaily Physics",
-      "readMin": 2,
+      "readMin": 3,
       "spectrum": "",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-      "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
-      "dek": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV.",
-      "content": "Ultraviolet (UV) light is already essential to a wide range of modern technologies. Beyond its natural presence in sunlight, it is used to disinfect surfaces, make biological materials fluoresce, and manufacture computer chips through a process called photolithography. In the future, microscopic sources of UV light built directly into photonic chips could enable smaller quantum computers, ultra-precise atomic clocks, and other advanced technologies.\n\nHowever, shrinking UV light sources to fit on a chip has presented a significant engineering challenge. Ultraviolet light rapidly loses power as it travels through optical waveguides, the tiny channels that carry light across a chip. This limitation has made it extremely difficult to develop compact UV sources with enough power for practical applications.\n\nNow, a Harvard-led research team has demonstrated a microscopic photonic device that produces approximately 120 times more UV power than previous comparable devices. The researchers, working in the laboratory of Marko Lončar, the Tiantsai Lin Professor of Electrical Engineering, achieved the breakthrough using a widely studied material called thin-film lithium niobate.\n\nPublished in Nature Communications , the findings establish lithium niobate as a promising platform for generating powerful ultraviolet light in compact devices while minimizing optical losses.\n\nRather than trying to deliver ultraviolet light directly through microscopic channels, the researchers designed a device that generates UV light from red light within the chip itself.\n\nThe approach relies on a process known as frequency upconversion. Inside the lithium niobate crystal, two photons of red light combine to produce a single ultraviolet photon with higher energy. Lithium niobate is particularly well suited to this process because of its exceptional ability to convert light from one frequency to another.\n\n\"Our group is perhaps best known for utilizing lithium niobate for photonic devices that operate at longer, infrared wavelengths -- closer to the realm of telecommunications signals,\" Lončar said.\n\nHowever, the team found that this transparent crystalline material, which has become increasingly important in integrated photonics, can also support light sources and guide light at much shorter wavelengths, including those in the ultraviolet range.\n\n\"When people think about [thin-film lithium niobate], they don't think of it as a UV material, but we show that it is,\" said co-first author Kees Franken, former research fellow in the Lončar lab. \"We also show that there are some other nonlinear effects happening that we don't fully understand yet.\"",
-      "image": "https://www.sciencedaily.com/images/1920/sidewall-poled-lithium-niobate-device.webp",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261111005855.htm",
+      "title": "Tiny flaws in diamonds could unlock a quantum computing revolution",
+      "dek": "Scientists have discovered a faster way to identify diamond-based materials that could power quantum computers and sensors at room temperature.",
+      "content": "A new computational technique could accelerate the search for diamond materials capable of powering future quantum computers and highly sensitive sensors. Developed by a researcher at the U.S. Department of Energy's (DOE) Princeton Plasma Physics Laboratory (PPPL), the method makes it much easier to identify promising materials for quantum technology, potentially opening the door to advances across many areas of science.\n\nThe approach has already revealed new candidates for quantum computing and sensing applications. The findings were recently published in ACS Central Science and have attracted attention from other researchers in the field.\n\nOne of the biggest challenges in developing quantum technology is finding materials that can maintain delicate quantum states under practical conditions. Many candidates require extremely low temperatures to function reliably. Diamond materials stand out because certain quantum properties can remain useful even at room temperature.\n\nThis capability could help advance technologies that are important to national research priorities and the development of next-generation computing. Quantum sensors promise levels of sensitivity and precision beyond those of conventional instruments, while quantum computers could eventually solve certain extraordinarily complex problems much faster than today's most powerful supercomputers.\n\nWhy Imperfect Diamonds Could Be the Key to Quantum Computing\n\nAlthough diamonds are made of carbon atoms, a flawless diamond crystal is not enough to create a useful quantum computing system. The key lies in tiny irregularities within the crystal structure.\n\nThese imperfections, known as defects, can occur when a carbon atom is absent from its normal position, when another element replaces a carbon atom, or when both changes occur together. The atoms surrounding these defects can form qubits, the basic units used to store and process quantum information in quantum computers and sensors.\n\nFinding the most useful defects, however, has been difficult. Accurately modeling their quantum behavior traditionally requires enormous computational resources, making it challenging to evaluate large numbers of possible candidates.\n\nMark Martirez, a staff research scientist at PPPL, developed a way to dramatically reduce the complexity of these calculations. Instead of simulating a much larger diamond structure, he isolates a small region containing just 16 to 30 atoms around a defect.\n\nBy \"carving out\" this tiny atomic cluster and treating it like a separate molecule, Martirez can use powerful computational methods that chemists have spent decades refining. These established techniques make it possible to analyze the quantum properties of diamond defects much more efficiently without sacrificing the high level of accuracy needed for the calculations.",
+      "image": "https://www.sciencedaily.com/images/1920/pink-diamond.webp",
       "gallery": [],
       "saved": false
     },
