@@ -1,125 +1,105 @@
 {
-  "generated_at": "2026-12-02T15:23:39Z",
+  "generated_at": "2026-12-03T20:02:46Z",
   "stories": [
     {
-      "id": "news-geopolitics-20261202-27cd3219",
-      "edition": "morning",
-      "featured": false,
-      "category": "Geopolitics & Global",
-      "source": "NPR World",
-      "readMin": 2,
-      "spectrum": "left",
-      "sourceUrl": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
-      "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-      "dek": "The U.N.",
-      "content": "Israeli military forces demolish houses in the southern village of Zawtar al-Sharqiyah, Lebanon, where Israeli forces are stationed, Nov. 19. Mohammed Zaatari/AP hide caption\n\nGENEVA — The U.N. human rights office says it has \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.\n\nMiddle East conflict Lebanese villagers return to wrecked homes as the Israeli army pulls back The findings in a new report also cite \"indiscriminate and targeted attacks\" by the militant group Hezbollah in northern Israel that could amount to war crimes.\n\nThe report from the Geneva-based rights office is not legally binding but could be considered by international prosecutors in current or future investigations or trials.\n\nIsrael's ambassador in Geneva, Jonathan Peled, said on X that the report is \"nothing more than an Ode to Hezbollah and should disturb all democratic countries.\"\n\nIsrael and Hezbollah have fought multiple wars since the Iran-backed Lebanese militant group was formed in the 1980s as a guerrilla force fighting the Israeli military's occupation of southern Lebanon at the time.\n\nA woman cries over a grave in a damaged cemetery in Nabatiyeh al-Fawqa, southern Lebanon, as residents visit their village to inspect their homes and retrieve belongings while marking Lebanon's Independence Day, Nov. 22. Mohammed Zaatari/AP hide caption\n\nThe latest conflict began on March 2 when Hezbollah fired missiles across the border, two days after Israel and the U.S. launched a war against Iran.\n\nMore than 4,000 people have been killed by Israeli strikes in Lebanon since March 2, according to the Lebanese health ministry, and some 1.2 million were displaced at the height of the conflict. A ceasefire has been in place since June, but about 300,000 people remain displaced.\n\nThe report said Israel may have committed crimes against humanity by forcibly transferring hundreds of thousands of civilians in southern Lebanon and carrying out \"murders through unlawful airstrikes and other intentional killings of civilians.\"\n\nA U.N. rights office assessment team that deployed to Lebanon in June found signs that Israeli airstrikes \"deliberately targeted and killed clearly identifiable\" journalists and first responders, such as paramedics and Red Cross staff, amounting to possible war crimes, the report said.\n\nThe team reached out to Israeli authorities repeatedly for information, cooperation and access to northern Israel to visit sites and interview witnesses and victims, but received no response, it said.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6509x3661+0+339/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcd%2F5f%2F871d8db3441da01c5f5137fe9b3d%2Fap26323409011472.jpg",
-      "gallery": [
-        {
-          "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6509x4340+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcd%2F5f%2F871d8db3441da01c5f5137fe9b3d%2Fap26323409011472.jpg",
-          "alt": "Israeli military forces demolish houses in the southern village of Zawtar al-Sharqiyah, Lebanon, where Israeli forces are stationed, Nov. 19."
-        },
-        {
-          "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4672x4672+1168+0/resize/100/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2Fe6%2F705920be46a09bdd2b396ad5411b%2Fmoe01329.jpg",
-          "alt": "A man assesses the rubble of a destroyed home in the village of Zawtar al-Gharbiyah in southern Lebanon."
-        },
-        {
-          "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6917x4611+0+0/resize/1100/quality/50/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc1%2F79%2F249743af4fc68c8f5ac88ca81920%2Fap26326390147579.jpg",
-          "alt": "A woman cries over a grave in a damaged cemetery in Nabatiyeh al-Fawqa, southern Lebanon, as residents visit their village to inspect their homes and retrieve belongings while marking Lebanon's Independence Day, Nov. 22."
-        }
-      ],
-      "saved": false,
-      "alsoCoveredBy": [
-        {
-          "outlet": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Times of Israel",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZHhQU0RuTTFPYlI4V1d6UTRoOGttVi1Zbzljdlo2ZUhqY3hIeU1xZ1U4cVpFbGRMUml6WnZfNmg5ME9mYU5iU1pMTkh3VUxzUFNTMmFrclJfb2xnRExlSWx1RXZFT2tnOVFWaHBfS25ZUXJtelZEOUt5ZnZoMnpuUTJraUZFdUFRRncxUHM1OVVhRDRpTENtMFlGZWlrS0Fqa3c3RXBLT3VQQjd0ZUdjRy1sYWluS0U0R3RXQy1oUnl3MTJEMFlmSm00Q01tRFJ2c2JSbjdtOA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "news-geopolitics-20261202-b88b8ba6",
+      "id": "news-geopolitics-20261203-c7df6616",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
       "source": "The Guardian",
       "readMin": 2,
       "spectrum": "left",
-      "sourceUrl": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
-      "title": "Unrwa fired 70 Gaza staff named on Israeli hitlist over safety fears, head of agency says",
-      "dek": "UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others The head of the UN relief agency for Palestinians sacked 70 employees in Gaza be…",
-      "content": "People gathered outside the Unrwa headquarters in Gaza City on Sunday for a rally calling for the preservation of the agency’s mandate and to oppose reductions in its services and staff layoffs. Photograph: Ahmed Shawwa/Middle East Images/AFP/Getty Images View image in fullscreen People gathered outside the Unrwa headquarters in Gaza City on Sunday for a rally calling for the preservation of the agency’s mandate and to oppose reductions in its services and staff layoffs. Photograph: Ahmed Shawwa/Middle East Images/AFP/Getty Images Gaza Unrwa fired 70 Gaza staff named on Israeli hitlist over safety fears, head of agency says UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others\n\nThe head of the UN relief agency for Palestinians sacked 70 employees in Gaza because he believed they were on an Israeli hitlist and their presence could endanger other staff and civilians.\n\nThe UN Relief and Works Agency’s acting commissioner general, Christian Saunders, said he had no choice but to dismiss the workers, not because there was evidence to support the Israeli claims but because there was strong reason to believe they would be targeted by Israel.\n\nThe sacked Palestinian staff from Unrwa have protested against their dismissal in response to what they say are groundless Israeli allegations they had ties with Hamas. Some of those affected and their families are staging a sit-in at an Unrwa centre in the southern Gaza city of Khan Younis, accusing the agency leadership of betraying them.\n\nView image in fullscreen Christian Saunders: ‘It wasn’t an easy decision. I felt it was best for the agency and the people we serve to do it.’ Photograph: Ben Dance/UK Foreign Office The 70 staff were on a list of 100 employees with alleged Hamas ties presented without supporting evidence by the Israeli authorities to the former Unrwa commissioner general Philippe Lazzarini in July 2024.\n\n“They got separated [contract terminated with a severance payment] for safety and security reasons, not because we had any proof that they were members of Hamas,” Saunders said in an interview in London.\n\nOf the remaining 30, seven left Unrwa and 23 have already been killed by the Israelis since the list was delivered. Saunders took the decision after a staff member was killed by an Israeli missile in southern Gaza City on 4 June.",
-      "image": "https://i.guim.co.uk/img/media/d12ea4c3c39952744657ec59b1be973c525db5ca/419_0_4012_3213/master/4012.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e6d979f3356d76f6b684a6f8d239dccb",
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+      "title": "US military describes plan to deploy 500 international troops to Gaza",
+      "dek": "Mission is to ‘establish security and facilitate demilitarisation’ in Israel-controlled areas, says Maj Gen Jasper Jeffers The US military has announced possible plans to deploy 500 international troo…",
+      "content": "Maj Gen Jasper Jeffers, the commander of the International Stabilization Force (ISF), declined to lay out plans for anything beyond a defensive base. Photograph: Ariel Schalit/Reuters View image in fullscreen Maj Gen Jasper Jeffers, the commander of the International Stabilization Force (ISF), declined to lay out plans for anything beyond a defensive base. Photograph: Ariel Schalit/Reuters Gaza US military describes plan to deploy 500 international troops to Gaza Mission is to ‘establish security and facilitate demilitarisation’ in Israel-controlled areas, says Maj Gen Jasper Jeffers\n\nThe US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague and limited mandate that offered no meaningful relief to Palestinians enduring a fourth winter of displacement under attack.\n\nThe US president, Donald Trump, is pushing for progress on his stalled “peace plan” for Gaza. More than a year after a nominal ceasefire agreement, Israeli attacks have killed over 1,400 Palestinians, reconstruction has not begun, and Israeli limits on aid shipments are causing immense suffering.\n\nHeavy rainfall overnight flooded the tents that house most Palestinians in Gaza , displacing thousands of families again, destroying food supplies and spreading illness. A five-year-old boy reportedly drowned in flood waters, the UN said.\n\n“[The UN] secretary-general is alarmed by the devastating impact of heavy rains, strong winds and flooding in Gaza, compounding the suffering of Palestinians after years of conflict, repeated displacement and appalling conditions of daily life,” a spokesperson said. “[António Guterres] urges Israeli authorities to comply with the obligations of Israel under international law and swiftly remove all obstacles to humanitarian relief.”\n\nView image in fullscreen Heavy rains have worsened conditions for displaced Palestinians in Gaza. Photograph: Mahmoud Issa/Reuters Trump’s plan calls for an international force to take over security in Gaza as the Israeli military withdraws and Hamas gives up its weapons. There is no political path to achieve either goal, leaving the embryonic International Stabilization Force (ISF) with an unclear mandate.\n\nAt a first press conference US Maj Gen Jasper Jeffers, who commands the ISF, described a mission to “establish security and control and facilitate demilitarisation” in Gaza, but declined to lay out plans for anything beyond a defensive base.\n\n“You start with the simple tasks,” Jeffers said. “Secure the fixed sites, secure the bases that you’re going to operate from, secure your routes, prepare the ground for additional forces, communicate, coordinate.”",
+      "image": "https://i.guim.co.uk/img/media/17c5e86e7a54d223e9a318ef88999ab1332a702e/0_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=aafda5a57d77f2cd74a743aa82d44ef4",
       "gallery": [
         {
-          "url": "https://i.guim.co.uk/img/media/3e28c0726fe99775dd037b8fe0ed84bb0cba31c1/2222_359_3790_3028/master/3790.jpg?width=445&dpr=1&s=none&crop=none",
-          "alt": "Christian Saunders: ‘It wasn’t an easy decision. I felt it was best for the agency and the people we serve to do it.’ Photograph: Ben Dance/UK Foreign Office"
+          "url": "https://i.guim.co.uk/img/media/192a7192c53811f2627bc0110a5e8e0668412c66/0_0_6000_4000/master/6000.jpg?width=445&dpr=1&s=none&crop=none",
+          "alt": "Heavy rains have worsened conditions for displaced Palestinians in Gaza. Photograph: Mahmoud Issa/Reuters"
+        },
+        "https://i.guim.co.uk/img/media/c99ed4564ed5a97153fdd3d5b52910545dc529e7/0_0_3763_2509/master/3763.jpg?width=445&dpr=1&s=none&crop=none"
+      ],
+      "saved": false,
+      "author": "Emma Graham-Harrison"
+    },
+    {
+      "id": "news-geopolitics-20261203-4c579c77",
+      "edition": "morning",
+      "featured": false,
+      "category": "Geopolitics & Global",
+      "source": "NY Post",
+      "readMin": 3,
+      "spectrum": "right",
+      "sourceUrl": "https://nypost.com/2026/12/03/world-news/us-backed-peacekeeping-force-to-enter-gaza-and-disarm-hamas-within-60-days-commander-says/",
+      "title": "US-backed peacekeeping force to deploy in Gaza with goal of disarming Hamas as part of Trumo’s Board of Peace plan",
+      "dek": "Around 500 peacekeeping troops will be deployed to the Gaza Strip within 60 days to disarm Hamas fighters, the US general leading the soldiers said on Thursday.",
+      "content": "Around 500 peacekeeping troops will be deployed to the Gaza Strip within 60 days to disarm Hamas fighters , the US general leading the soldiers said on Thursday.\n\nMaj. Gen. Jasper Jeffers said the next phase of President Trump’s peace deal will forward after Israel approved a pilot deployment of the armed International Stabilization Force (ISF) earlier this week.\n\nMorocco and Uganda are expected to contribute troops for the initial deployment, with the former finalizing a deal with the Board of Peace to supply the soldiers, according to Israeli media.\n\nTroops from Kosovo, Albania, Kazakhstan, Burundi, Georgia, Vietnam and Indonesia are also among those expected to fill out the 20,000 positions proposed for the Gaza peacekeepers.\n\nOnly Morocco, Kosovo and Albania have so far signed formal agreements to contribute troops to the ISF, according to Trump’s Board of Peace — with negotiations continuing with the other countries.\n\nThe ISF troops will be armed with handguns and rifles, but they will not be equipped with tanks, mortars or heavy machine guns, Ynet reported.\n\nParticipating countries will also not be allowed to bring in their own military vehicles and will instead be dependent on the standardized armored vehicles procured by the US.\n\nThe soldiers will also be in constant communication with the Israeli Defense Forces to avoid any clashes as the Jewish state continues its strikes in Gaza .\n\nThe IDF has previously been accused of attacking United Nations peacekeeping forces in Lebanon, who are overseeing the cease-fire deal with Hezbollah.\n\nJeffers, who was tapped to lead the force, said the troops would be deployed to the southern city of Rafah near the Egyptian border, which is currently under Israeli military control.\n\nThe general reiterated that the troops’ sole task would be to disarm Hamas and oversee the security of the Gaza Strip until Israel withdraws its army and a new government can be established.\n\nThe initial deployment would be in charge of securing roads, bases and other sites, and preparing for additional forces to ​enter Gaza, Jeffers added.\n\nThe troops are expected to have little to no contact with the more than two million people living inside Gaza, the general said.\n\nWhile the US is commanding the ISF, no American troops will be deployed to Gaza, Washington has insisted.\n\nIt remains to be seen how the plan would be carried out as disagreements remain between Israel and Hamas on how to end the war.",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150866267.jpg?quality=75&strip=all&w=1200",
+      "gallery": [
+        {
+          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/isf-speaks-forces-mission-gaza-150833284.jpg?w=1024",
+          "alt": "Maj. Gen. Jasper Jeffers, commander of the International Stabilization Force, said 500 troops would be deployed to the Gaza Strip within 60 days. AP Photo/Ariel Schalit"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/03c99063f43d5ff8be5464f23df172f935bd20c6/0_0_5472_3648/master/5472.jpg?width=445&dpr=1&s=none&crop=none",
-          "alt": "A relative grieves over the body of Adel al-Helo, an Unrwa employee killed in an Israeli strike in Jabaliya, in the northern Gaza Strip, last month. Photograph: Omar al-Qattaa/AFP/Getty Images"
+          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/3000-people-confirmed-dead-many-150865211.jpg?w=1024",
+          "alt": "Morocco has agreed to send its troops as part of the first-wave deployment of the ISF. Getty Images"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/2ee75e4c70f384e6eb3cded739b0441b5ccadf78/0_0_4000_2252/master/4000.jpg?width=445&dpr=1&s=none&crop=none",
-          "alt": "Bassem Abu Mousa said that after his sacking, ‘our living conditions are now extremely difficult’. Photograph: Amjed Tantesh/The Guardian"
+          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/democratic-republic-congo-rebels-continued-150865193.jpg?w=1024",
+          "alt": "Members of the Uganda Peoples’ Defense Forces are also expected to serve in the initial ISF deployment. AFP via Getty Images"
         }
       ],
       "saved": false,
-      "author": "Seham Tantesh"
+      "author": "Ronny Reyes"
     },
     {
-      "id": "news-geopolitics-20261202-5b143016",
+      "id": "news-geopolitics-20261203-5f568ca7",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
       "source": "The Hindu",
       "readMin": 2,
       "spectrum": "left",
-      "sourceUrl": "https://www.thehindu.com/news/national/karnataka/551-kg-of-suspected-pds-rice-seized-from-abandoned-auto-in-bengalurus-indiranagar/article71768934.ece",
-      "title": "551 kg of suspected PDS rice seized from abandoned auto in Bengaluru’s Indiranagar",
-      "dek": "",
-      "content": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nThe View From India Looking at World Affairs from the Indian perspective.\n\nFirst Day First Show News and reviews from the world of cinema and streaming.\n\nToday's Cache Your download of the top 5 technology stories of the day.\n\nData Point Decoding the headlines with facts, figures, and numbers\n\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\n\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\n\nThe bags were weighed and found to contain a total of 5.51 quintals (551 kg) of rice, valued at ₹13,224. | Photo Credit: File photo\n\nOfficials of the Food and Civil Supplies Department have seized 551 kg of suspected illegally stored Public Distribution System (PDS) ration rice worth ₹13,224 from an abandoned passenger autorickshaw parked on a service road near the BMTC depot in Indiranagar on Tuesday.\n\nActing on a tip-off about the illegal storage of ration rice inside an old passenger autorickshaw, Food Inspector T. Srinivasamurthy, attached to the East Zone office of the Department of Food, Civil Supplies and Consumer Affairs, conducted an inspection around 10 a.m. on December 1.\n\nDuring the inspection, officials found an old autorickshaw bearing a registration number parked at the spot. Neither the driver nor anyone claiming ownership of the vehicle was present.\n\nIn the presence of panch witnesses and local police personnel, officials searched the vehicle and found 14 sealed plastic bags containing rice. The bags were weighed and found to contain a total of 5.51 quintals (551 kg) of rice, valued at ₹13,224.\n\nOfficials questioned people in the vicinity, but nobody could provide information about the owner of the rice, the autorickshaw, or its source.\n\nThe seized rice and the autorickshaw have been taken into custody. Based on the Food Inspector’s complaint, the Indiranagar police registered a case under Sections 3 and 7 of the Essential Commodities Act, 1955, and are investigating to identify those responsible for storing the rice illegally and establish its source and intended recipients. The police are yet to identify the person who abandoned the autorickshaw and the suspected ration rice.\n\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.",
-      "image": "https://th-i.thgim.com/public/incoming/wbl78s/article71769626.ece/alternates/LANDSCAPE_1200/rice-14.jpeg",
+      "sourceUrl": "https://www.thehindu.com/news/national/karnataka/air-india-to-deploy-retrofitted-boeing-787-8-on-bengaluru-london-route-from-jan-1/article71773362.ece",
+      "title": "Air India to deploy retrofitted Boeing 787-8 on Bengaluru-London route from Jan. 1",
+      "dek": "The retrofitted Boeing 787-8 features 20 Business Class suites, 25 Premium Economy seats and 205 Economy Class seats",
+      "content": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nThe View From India Looking at World Affairs from the Indian perspective.\n\nFirst Day First Show News and reviews from the world of cinema and streaming.\n\nToday's Cache Your download of the top 5 technology stories of the day.\n\nData Point Decoding the headlines with facts, figures, and numbers\n\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\n\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\n\nThe retrofitted Boeing 787-8 features 20 Business Class suites, 25 Premium Economy seats and 205 Economy Class seats. | Photo Credit: Special arrangement\n\nAir India will deploy its retrofitted Boeing 787-8 aircraft across seven weekly Bengaluru -London Heathrow flights starting January 1, 2027, upgrading the cabin experience, including the introduction of premium economy, for travellers on the route.\n\nThe retrofitted Boeing 787-8 features 20 Business Class suites, 25 Premium Economy seats and 205 Economy Class seats.\n\nAcross all cabins, passengers can avail Air India’s upgraded in-flight entertainment system and refreshed interiors, including new carpets and curtains, upgraded wall laminates, and refurbished lavatories.\n\nPremium Economy, introduced on the Bengaluru-London Heathrow route for the first time, features 25 seats in a 2-3-2 configuration with a 38-inch seat pitch, seven-inch recline, adjustable headrests, calf and leg rests, and enhanced privacy. Each seat is equipped with a 13.3-inch 4K QLED HDR screen, Type-A and Type-C charging ports, and a bottle holder.\n\nBusiness Class features 20 suites in a 1-2-1 configuration, offering direct aisle access from every seat. The suites include privacy doors, fully flat beds measuring 79 inches, 17-inch 4K QLED HDR screens, multiple charging options, and dedicated storage spaces.\n\nThe 205-seat Economy Class cabin is configured in a 3-3-3 layout and features ergonomically designed seats with a 31/32-inch pitch and five-inch recline, 11.6-inch 4K QLED HDR screens, and Type-A and Type-C charging ports.\n\nWith this, all 49 weekly Air India flights between India and London Heathrow, across Delhi, Mumbai and Bengaluru, will feature aircraft with new or upgraded cabin interiors from January 2027.\n\n“The upgraded onboard experience is complemented by Air India’s dedicated lounge at Bengaluru Airport, offering eligible premium guests a comfortable space to relax, dine and unwind before departure,” the airline said.",
+      "image": "https://th-i.thgim.com/public/incoming/7zdhdf/article71774525.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-03%20at%2019.55.16.JPEG",
       "gallery": [],
       "saved": false
     },
     {
-      "id": "news-tech-20261202-3a991ecd",
+      "id": "news-tech-20261203-db650016",
       "edition": "morning",
       "featured": false,
       "category": "Tech & AI",
-      "source": "Ars Technica",
-      "readMin": 3,
+      "source": "The Verge",
+      "readMin": 2,
       "spectrum": "",
-      "sourceUrl": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
-      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
-      "dek": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
-      "content": "“Five champions to guard against evil and fashion a titan to stand before the most dire of threats.”\n\nAmazon MGM is really leaning into 1980s nostalgia, first with this year’s live-action Masters of the Universe and next year with Voltron , a live-action film based on the popular 1980s animated series (itself an English-dubbed adaptation of the Japanese animated series Beast King Go-Lion ). The first trailer just dropped, and according to one enthusiastic Ars staffer, “I’m 10,000 percent all-in, dynatherms connected, form blazing sword, let’s GOOOOOOOOOO!”\n\nPlans for a live-action movie have been discussed since 2005, but nothing ever got off the ground. Netflix and DreamWorks teamed up in 2016 to create a critically acclaimed rebooted animated series, Voltron: Legendary Defender , which ran through December 2018. But Amazon MGM revived the dream of a live-action movie in 2022, tapping Rawson Marshall Thurber ( Dodgeball, We’re the Millers, Red Notice ) to direct. (Oh yes, there will be merch, courtesy of a deal with Hasbro.)\n\n“I fell in love with Voltron when I was nine years old. And I wanted to tell a story that would feel like how I felt when I discovered Voltron for the first time, a movie that would not only thrill and excite 10-year-old boys and girls around the world, but grown-up 10-year-olds like me,” Thurber told IGN . “Plus I have kids, two girls and a boy, 10, nine, and six, so this was my chance to make a movie for them.”\n\nThe film is set two generations after the events of the original animated series. “I wanted to welcome in a whole new generation of Voltron fans with a whole new generation of pilots,” Thurber said , adding, “We took our cues from the original series,” not the “fabulous” Netflix series.\n\nIn this epic fantasy adventure, a young man from Earth is whisked across the galaxy and discovers he is destined to help save the universe from galactic domination. Joining four guardians to pilot gigantic robotic Lions, he must learn to trust, to lead, and to open his heart—for only when five fight as one can they form Voltron, Defender of the Universe.\n\nDaniel Quinn-Toye stars as Mac, a teen on Earth who has just lost his mother—only to find she was the original Green Lion pilot. It’s his destiny to assume that role to save the universe from a new galactic threat: Zarkon III (Sterling K. Brown), who is aided by the evil Witch Haggar (Rita Ora). Mac finds a mentor in King Alrin (Henry Cavill), grandson of King Alfor and Princess Allura’s son (both characters featured in the original series).",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/voltronTOP-1152x648.jpg",
-      "gallery": [
-        "https://cdn.arstechnica.net/wp-content/uploads/2026/12/voltron4-1024x477.jpg",
-        "https://cdn.arstechnica.net/wp-content/uploads/2026/12/voltron2-1024x577.jpg",
-        "https://cdn.arstechnica.net/wp-content/uploads/2026/12/voltron3-1024x684.jpg"
-      ],
+      "sourceUrl": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+      "dek": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it.",
+      "content": "Pillowfort is another AI game-making experiment from Google.\n\nPillowfort is another AI game-making experiment from Google.\n\nGoogle is announcing a new experimental AI game-making tool called Pillowfort that’s designed for “co-creation with AI,” according to a blog post . Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer Ustwo Games) and Plai have already used Pillowfort to build games.\n\nStart with a plan, your own art, or both: Kick off with a few guided questions about your concept, mechanics, player, and visual style, or upload your own hand-drawn sketches and custom assets right from the start. Your uploads are not used to train our models.\n\nDirect changes on the canvas, not just in chat: Pause your live game and circle, sketch, or pin comments directly on the screen to show exactly what you want adjusted, paired with conversational edits.\n\nRemix your work and let others too: Share a hosted link so others can play in a browser or remix a copy into their own idea, or export your full project as a ZIP file to take it further on your own.\n\nComing soon — Publish to Playground: In the coming months, you will be able to publish your games directly to Google’s Playground.\n\nYou’ll be able to access a selection of games from the jump, but Google will also let you remix games if you’d like. Pillowfort will initially be available for users 18 and up in the US, India, Japan, Mexico, Nigeria, Pakistan, and the Philippines, and you’ll be able to access it at labs.google/pillowfort.\n\nPillowfort isn’t Google’s only AI game-making tool; in October, the company announced Playground , which lets you build games from AI prompts. Meta and Roblox are also working on AI-powered game creation tools.\n\nCorrection, December 3rd : A previous version of this story said that Monument Valley developer Ustwo has started using Pillowfort. It is actually Ustwo, a separate company from Monument Valley developer Ustwo Games, that has been using Pillowfort.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "gallery": [],
       "saved": false,
-      "author": "Jennifer Ouellette"
+      "author": "Jay Peters"
     },
     {
-      "id": "news-quantum-20261202-1bcb475d",
+      "id": "news-quantum-20261203-bb048713",
       "edition": "morning",
       "featured": false,
       "category": "Quantum & Physics",
       "source": "ScienceDaily Physics",
-      "readMin": 2,
+      "readMin": 3,
       "spectrum": "",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/10/261011211554.htm",
-      "title": "Scientists recreate a bizarre quantum effect that stops a particle cold",
-      "dek": "Oxford physicists have recreated a bizarre quantum effect in which a particle responds to a magnetic field without ever traveling through it.",
-      "content": "A particle does not have to pass through a magnetic field to be influenced by it. That surprising feature of quantum physics has now been recreated by researchers at the University of Oxford, who used a hybrid quantum computer to demonstrate how an invisible magnetic influence can bring a simulated particle's movement to a complete stop.\n\nThe experiment reproduced a phenomenon known as the Aharonov-Bohm effect, in which a charged particle traveling around a region containing magnetic flux experiences a measurable change in its quantum state, even though its path never takes it through the magnetic field itself.\n\nThe Oxford team achieved this using a quantum system that combines qubits, the basic units of quantum information, with quantum oscillators, which represent vibrating motion. Their findings, published in Nature Physics , demonstrate how this combination could help scientists investigate fundamental interactions between matter and fields that are increasingly difficult to simulate using conventional computers.\n\nIn everyday physics, a charged particle responds to the electric and magnetic fields it encounters. Quantum mechanics, however, reveals that particles can behave in ways that have no straightforward counterpart in our ordinary experience.\n\nIn 1959, physicists Yakir Aharonov and David Bohm predicted that a charged particle could be affected by magnetic flux even if it traveled entirely outside the region containing the magnetic field. Rather than experiencing a conventional magnetic force along its path, the particle would undergo a change in its quantum phase.\n\nQuantum phase describes an aspect of a particle's wave behavior that influences how different possible paths interfere with one another. Although the phase itself is not directly visible, differences in phase can produce measurable effects.\n\nThe prediction became known as the Aharonov-Bohm effect and was eventually verified in experiments involving real electrons. It remains one of the clearest demonstrations that the quantum world operates according to rules that go beyond the familiar laws of classical physics.\n\nResearchers are now exploring how this phenomenon behaves in more complex theoretical systems known as lattice gauge theories.\n\nThese theories describe how matter interacts with fields associated with fundamental forces. They represent space as a grid, with matter located at individual points and fields associated with the connections between them. Such models are particularly important in particle physics and high-energy physics, where scientists study the basic particles and interactions that make up the universe.",
-      "image": "https://www.sciencedaily.com/images/1920/hybrid-quantum-system-loop.webp",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261111005855.htm",
+      "title": "Tiny flaws in diamonds could unlock a quantum computing revolution",
+      "dek": "Scientists have discovered a faster way to identify diamond-based materials that could power quantum computers and sensors at room temperature.",
+      "content": "A new computational technique could accelerate the search for diamond materials capable of powering future quantum computers and highly sensitive sensors. Developed by a researcher at the U.S. Department of Energy's (DOE) Princeton Plasma Physics Laboratory (PPPL), the method makes it much easier to identify promising materials for quantum technology, potentially opening the door to advances across many areas of science.\n\nThe approach has already revealed new candidates for quantum computing and sensing applications. The findings were recently published in ACS Central Science and have attracted attention from other researchers in the field.\n\nOne of the biggest challenges in developing quantum technology is finding materials that can maintain delicate quantum states under practical conditions. Many candidates require extremely low temperatures to function reliably. Diamond materials stand out because certain quantum properties can remain useful even at room temperature.\n\nThis capability could help advance technologies that are important to national research priorities and the development of next-generation computing. Quantum sensors promise levels of sensitivity and precision beyond those of conventional instruments, while quantum computers could eventually solve certain extraordinarily complex problems much faster than today's most powerful supercomputers.\n\nWhy Imperfect Diamonds Could Be the Key to Quantum Computing\n\nAlthough diamonds are made of carbon atoms, a flawless diamond crystal is not enough to create a useful quantum computing system. The key lies in tiny irregularities within the crystal structure.\n\nThese imperfections, known as defects, can occur when a carbon atom is absent from its normal position, when another element replaces a carbon atom, or when both changes occur together. The atoms surrounding these defects can form qubits, the basic units used to store and process quantum information in quantum computers and sensors.\n\nFinding the most useful defects, however, has been difficult. Accurately modeling their quantum behavior traditionally requires enormous computational resources, making it challenging to evaluate large numbers of possible candidates.\n\nMark Martirez, a staff research scientist at PPPL, developed a way to dramatically reduce the complexity of these calculations. Instead of simulating a much larger diamond structure, he isolates a small region containing just 16 to 30 atoms around a defect.\n\nBy \"carving out\" this tiny atomic cluster and treating it like a separate molecule, Martirez can use powerful computational methods that chemists have spent decades refining. These established techniques make it possible to analyze the quantum properties of diamond defects much more efficiently without sacrificing the high level of accuracy needed for the calculations.",
+      "image": "https://www.sciencedaily.com/images/1920/pink-diamond.webp",
       "gallery": [],
       "saved": false
     },
@@ -210,6 +190,34 @@
       "imageKind": "category"
     },
     {
+      "id": "arxiv-2612.02966",
+      "edition": "morning",
+      "tag": "NV & Quantum Sensing",
+      "title": "Decoherence-resilient distributed quantum sensing beyond the standard quantum limit",
+      "authors": "Dong-Hyun Kim, Ilhwan Kim, Yosep Kim et al.",
+      "year": "2026",
+      "arxivId": "2612.02966",
+      "journal": "arXiv:2612.02966 [quant-ph]",
+      "url": "https://arxiv.org/abs/2612.02966",
+      "pdfUrl": "https://arxiv.org/pdf/2612.02966",
+      "readTime": "2 min read",
+      "tldr": "Distributed quantum sensing exploits entangled states to estimate global functions of physical quantities with enhanced sensitivity beyond the standard quantum limit (SQL). In practice, however, unavoidable decoherence degrades quantum coherence and can lead to sensitivities lower than those of classical strategies.",
+      "takeaways": [
+        "Distributed quantum sensing exploits entangled states to estimate global functions of physical quantities with enhanced sensitivity beyond the standard quantum limit (SQL).",
+        "In practice, however, unavoidable decoherence degrades quantum coherence and can lead to sensitivities lower than those of classical strategies.",
+        "Our results establish a practical route to decoherence-resilient quantum sensor networks with currently available entangled resources."
+      ],
+      "matched": [
+        "quantum sensing",
+        "decoherence",
+        "coherence",
+        "sensor"
+      ],
+      "saved": false,
+      "image": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=1200&q=80",
+      "imageKind": "category"
+    },
+    {
       "id": "arxiv-2611.33481",
       "edition": "morning",
       "tag": "NV & Quantum Sensing",
@@ -238,87 +246,59 @@
       "imageKind": "category"
     },
     {
-      "id": "arxiv-2611.33085",
+      "id": "arxiv-2612.02897",
       "edition": "morning",
       "tag": "NMR & Spin Control",
-      "title": "Signatures of Kitaev quantum spin liquid states in $α$-RuCl$_3$ revealed by nitrogen-vacancy spin-noise spectroscopy",
-      "authors": "Jitender Kumar, Sehrish Iqbal, Himani Saraswat et al.",
+      "title": "A True Arbitrary Waveform Programmable Pulsed NMR and NQR Setup for Undergraduate Instruction",
+      "authors": "Dante Ratchev, Shivjeet Chanan, Eugene V. Colla et al.",
       "year": "2026",
-      "arxivId": "2611.33085",
-      "journal": "arXiv:2611.33085 [cond-mat.str-el]",
-      "url": "https://arxiv.org/abs/2611.33085",
-      "pdfUrl": "https://arxiv.org/pdf/2611.33085",
+      "arxivId": "2612.02897",
+      "journal": "arXiv:2612.02897 [physics.ed-ph]",
+      "url": "https://arxiv.org/abs/2612.02897",
+      "pdfUrl": "https://arxiv.org/pdf/2612.02897",
       "readTime": "2 min read",
-      "tldr": "Bond-dependent magnetic interactions, strong spin-orbit coupling, and quantum fluctuations in $α$-RuCl$_3$ make it an archetypical candidate for exotic Kitaev quantum spin liquid (QSL) states. While electronic transport, neutron scattering, optical and tunneling spectroscopies were used to probe global QSL signatures in large scale $α$-RuCl$_3$ samples, nanoscale evidence of local QSL behavior via a non-invasive experimental probe is still missing.",
+      "tldr": "Nuclear magnetic resonance (NMR) and nuclear quadrupole resonance (NQR) spectroscopy provide valuable opportunities for undergraduate students to experimentally investigate nuclear spin dynamics and quantum mechanics. However, commercial benchtop spectrometers commonly used in undergraduate laboratories can limit access to the underlying electronics and flexibility in RF waveform control.",
       "takeaways": [
-        "Here, we use diamond nitrogen-vacancy (NV) spin-noise spectroscopy to probe QSL states in α-RuCl3 nanoflakes with thicknesses ranging from 8 to 150 nm over a temperature range of 4.3-250 K.",
-        "Our measurements reveal a pronounced decrease in the NV spin-lattice relaxation time ($T_{1}$) below ~100 K in proximity to the $α$-RuCl$_3$ flakes, indicating enhanced GHz-frequency magnetic fluctuations.",
-        "These results establish NV spin-noise spectroscopy as a local, non-invasive probe of low-energy spin dynamics in $α$-RuCl$_3$ nanoflakes and open a route to testing predicted noise signatures of fractionalized excitations in atomically thin QSL candidates."
+        "Nuclear magnetic resonance (NMR) and nuclear quadrupole resonance (NQR) spectroscopy provide valuable opportunities for undergraduate students to experimentally investigate nuclear spin dynamics and quantum mechanics.",
+        "Here, we present a modular pulsed-NMR/NQR spectrometer for undergraduate instruction built with a commercially available arbitrary waveform generator and custom software developed in the Keysight Visual Engineering Environment.",
+        "We demonstrate the system's capabilities through NMR measurements of glycerin and NQR measurements of $\\mathrm{NaClO_3}$, and outline representative experiments for student exploration."
       ],
       "matched": [
+        "nmr",
+        "nuclear magnetic resonance",
         "spin dynamics",
-        "nitrogen-vacancy",
-        "diamond",
-        "measurement"
+        "pulse sequence"
       ],
       "saved": false,
       "image": "https://images.unsplash.com/photo-1666112835145-d79fc3f2e008?auto=format&fit=crop&w=1200&q=80",
       "imageKind": "category"
     },
     {
-      "id": "arxiv-2611.16252",
+      "id": "arxiv-2612.02830",
       "edition": "morning",
       "tag": "NMR & Spin Control",
-      "title": "Bright and Uniform Silicon Carbide Nanophotonic Arrays for Scalable Nanoscale Quantum Sensing",
-      "authors": "Chenyang Liao, Chihang Luo, Xin Chen et al.",
+      "title": "Quantum Spin Dynamics as Geometry",
+      "authors": "Vahid Azimi Mousolou, Alireza Ataei, Olle Eriksson",
       "year": "2026",
-      "arxivId": "2611.16252",
-      "journal": "arXiv:2611.16252 [physics.optics]",
-      "url": "https://arxiv.org/abs/2611.16252",
-      "pdfUrl": "https://arxiv.org/pdf/2611.16252",
+      "arxivId": "2612.02830",
+      "journal": "arXiv:2612.02830 [quant-ph]",
+      "url": "https://arxiv.org/abs/2612.02830",
+      "pdfUrl": "https://arxiv.org/pdf/2612.02830",
       "readTime": "2 min read",
-      "tldr": "Silicon carbide (SiC) spin defects are emerging as powerful platforms for nanoscale quantum sensing due to their near-surface stability, near-infrared emission, and CMOS compatibility. However, poor photon collection efficiency and the reliance on randomly distributed defects hinder the realization of practical, large-scale devices.",
+      "tldr": "Spin dynamics is conventionally described by the phenomenological Landau-Lifshitz (LL) and Landau-Lifshitz-Gilbert (LLG) equations, formulated within a classical framework. Quantum analogs of these equations have also been introduced through physically motivated constructions [Phys.",
       "takeaways": [
-        "Silicon carbide (SiC) spin defects are emerging as powerful platforms for nanoscale quantum sensing due to their near-surface stability, near-infrared emission, and CMOS compatibility.",
-        "Furthermore, we apply these devices to nuclear magnetic resonance (NMR), successfully demonstrating external nanoscale nuclear-spin detection.",
-        "These results establish our SiC nanopillars as robust building blocks for scanning quantum probes and scalable sensor networks."
+        "133, 266704 (2024)], providing important, yet specific descriptions of quantum spin dynamics.",
+        "Here, we establish a unifying geometric framework for classical and quantum spin dynamics.",
+        "In higher-dimensional systems, however, the underlying geometry reveals additional linearly independent decoherence channels, already in three-dimensional Hilbert spaces (qutrits), that cannot be captured by the existing equations."
       ],
       "matched": [
-        "nmr",
-        "nuclear magnetic resonance",
-        "quantum sensing",
-        "sensor"
+        "spin dynamics",
+        "decoherence",
+        "master equation",
+        "coherence"
       ],
       "saved": false,
-      "image": "https://images.unsplash.com/photo-1527409335569-f0e5c91fa707?auto=format&fit=crop&w=1200&q=80",
-      "imageKind": "category"
-    },
-    {
-      "id": "arxiv-2611.41751",
-      "edition": "morning",
-      "tag": "NV & Quantum Sensing",
-      "title": "Optimizing the performances of quantum sensing foils based on boron vacancy centers in hexagonal boron nitride",
-      "authors": "J. Lacaze, T. Clua-Provost, T. Poirier et al.",
-      "year": "2026",
-      "arxivId": "2611.41751",
-      "journal": "arXiv:2611.41751 [quant-ph]",
-      "url": "https://arxiv.org/abs/2611.41751",
-      "pdfUrl": "https://arxiv.org/pdf/2611.41751",
-      "readTime": "2 min read",
-      "tldr": "Boron vacancy (V$_\\text{B}^-$) centers in hexagonal boron nitride (hBN) offer a promising route toward quantum sensing and imaging technologies based on a two-dimensional material platform. In this work, we investigate the optical and spin properties of V$_\\text{B}^-$ center ensembles generated by neutron irradiation of monoisotopic h$^{10}$B$^{15}$N crystals over a broad range of irradiation doses, with the aim of identifying the irradiation conditions that optimize magnetic field sensing performance.",
-      "takeaways": [
-        "Boron vacancy (V$_\\text{B}^-$) centers in hexagonal boron nitride (hBN) offer a promising route toward quantum sensing and imaging technologies based on a two-dimensional material platform.",
-        "These measurements identify an optimal neutron irradiation regime yielding a DC magnetic field sensitivity of $η_{\\rm opt}\\sim 10~μ$T/$\\sqrt{\\rm Hz}$ under diffraction-limited laser excitation, while maintaining spin coherence times close to the limit imposed by fluctuations of the intrinsic nuclear spin bath in hBN.",
-        "Our results provide important guidelines for optimizing V$_\\text{B}^-$ center ensembles in hBN for two-dimensional quantum sensing applications"
-      ],
-      "matched": [
-        "quantum sensing",
-        "spin bath",
-        "coherence",
-        "measurement"
-      ],
-      "saved": false,
-      "image": "https://images.unsplash.com/photo-1694903110330-cc64b7e1d21d?auto=format&fit=crop&w=1200&q=80",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
       "imageKind": "category"
     }
   ]
