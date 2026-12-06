@@ -1,126 +1,119 @@
 {
-  "generated_at": "2026-12-06T00:42:33Z",
+  "generated_at": "2026-12-06T12:47:03Z",
   "stories": [
     {
-      "id": "news-geopolitics-20261206-02698542",
+      "id": "news-geopolitics-20261206-93bcdb91",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
-      "source": "NY Post",
+      "source": "BBC World",
       "readMin": 2,
-      "spectrum": "right",
-      "sourceUrl": "https://nypost.com/2026/12/05/world-news/iran-claims-us-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/",
-      "title": "Iran changes its tune on downed US F-16 near Strait of Hormuz — now claiming American friendly fire",
-      "dek": "Iranian officials and state media offered conflicting accounts of what brought down a US F-16 near the Strait of Hormuz -- initially claiming Iranian air defenses struck the fighter jet before blaming…",
-      "content": "Iranian officials and state media offered conflicting accounts of what brought down a US F-16 near the Strait of Hormuz — initially claiming Iranian air defenses struck the fighter jet before blaming American friendly fire.\n\nThe Pentagon has yet to release an official cause of the incident.\n\nIran’s Mehr news agency made the initial claim Saturday that the country’s air defenses shot down the aircraft.\n\nThe report was promptly scrubbed, and Ebrahim Zolfaghari, spokesman for Khatam al-Anbiya Central Headquarters, Iran’s joint military command, claimed the aircraft was instead struck by another American F-16.\n\nHe blamed US Central Command (CENTCOM) for what he called a “gross operational error and misidentification,” Iran International reported .\n\nCENTCOM has not disclosed what brought down the fighter jet but confirmed that the pilot was rescued after ejecting near the coast of Oman, where the US military is enforcing a naval blockade.\n\nCENTCOM said the “exact cause of the incident is under investigation” and that “the pilot remains in good condition.”\n\nA US official, however, told CBS News the plane is believed to have been hit by a surface-to-air missile.\n\nThe pilot was flying solo on a routine patrol shortly after 1 p.m. ET when he ejected, an official told The New York Times.\n\nThe reason the pilot ejected remained “unclear,” the Times reported, citing an official who ruled out weather as a factor but could not say whether the fighter jet had been struck by an Iranian missile or drone.\n\nAir & Space Forces Magazine, however, reported that the downing “is believed to be the result of friendly fire from another American fighter aircraft,” citing people familiar with the initial US review.\n\nMorning Report delivers the latest news, videos, photos and more.\n\nBy clicking above you agree to the Terms of Use and Privacy Policy .\n\nIt wasn’t the first time an unmanned vessel had been deployed to rescue American military personnel in the region.\n\nIn June, an unmanned Saronic Corsair vessel rescued the Army crew of an AH-64 Apache helicopter that went down off the coast of Oman.\n\nThe US and Israel have pounded Iran’s air defenses and missile stockpiles since launching their initial strikes in February. But Tehran has retained the ability to strike US allies throughout the region.\n\nTrump in early November described a fresh round of US attacks on Iran’s air defenses as “minor.”",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151089161.jpg?quality=75&strip=all&w=1200",
+      "spectrum": "center",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "dek": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "content": "Hamas military chief killed in overnight Gaza strike, says IDF\n\nIsrael killed the leader of Hamas's military wing in Gaza City in an overnight strike, the Israel Defense Forces (IDF) said on Sunday.\n\nPrime Minister Benjamin Netanyahu and Defence Minister Israel Katz said Nafez Sabih was targeted in a joint operation by the IDF and Shin Bet, Israel's security agency.\n\nSabih is the fifth commander to lead Hamas's military wing since the start of the Gaza war in October 2023.\n\nThe IDF said Sabih was killed \"to remove the threat he posed\". A Hamas spokesperson confirmed his death on Telegram.\n\nThe IDF statement added: \"This is the offensive policy of our government, and we will continue to implement it with full determination until Hamas is no longer in Gaza - and Gaza is free of any threat.\"\n\nIt added that Sabih had held several key Hamas positions, including head of its military intelligence.\n\nSabih died in an attack on an apartment building, with Palestinian media reporting a total of four people were killed in the strike.\n\nFootage reportedly from the scene shows an apartment in Gaza City almost completely destroyed.\n\nThe IDF said that prior to the strike, \"measures were taken to mitigate harm to civilians, including the use of precision munitions and aerial surveillance\".\n\nNetanyahu and Katz said in a joint statement on Sunday: \"As we promised, no Hamas leader will be immune. We will settle accounts with each and every one of them.\"\n\nThe IDF said Sabih had led Hamas's military wing following the death of his predecessor, Mohammed Odeh, who was killed in an Israeli air strike on the Gaza Strip in May.\n\nIzz ad-Din al-Haddad, who led the group's armed wing before Odeh, was killed a few days before him in another Israeli air strike.\n\nA Hamas spokesperson, Basem Naim, confirmed the news of Sabih's death, writing on Telegram: \"This is a profound loss.\"\n\nHe added: \"As for our enemy: You have succeeded in killing the leaders, but you will not succeed in breaking our will.\"\n\nThe Gaza war was triggered by the Hamas-led attack on southern Israel on 7 October 2023, when about 1,200 people were killed and 251 others were taken hostage.\n\nSince then, more than 74,800 people have been killed in Israeli attacks in Gaza, including 1,739 during the ceasefire, according to the territory's Hamas-run health ministry.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
       "gallery": [
+        "https://ichef.bbci.co.uk/ace/standard/2048/cpsprodpb/90a4/live/02d1fbb0-e8d5-11f1-99b6-a35a62fa4264.jpg",
         {
-          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/2026-u-s-air-force-149854888_02339d.jpg?w=1024",
-          "alt": "Iranian state media changed its initial statement about what caused the downing of a US F-16 near the Strait of Hormuz. ZUMAPRESS.com"
-        },
-        {
-          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/irans-military-spokesperson-ebrahim-zolfaghari-151087654.jpg?w=1024",
-          "alt": "Iranian military spokesperson Ebrahim Zolfaghari said friendly fire caused the incident, without providing evidence."
-        },
-        {
-          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/2026-speaking-front-air-force-151051347.jpg?w=1024",
-          "alt": "President Trump said the pilot was in “great shape,” and suggested Iranian fire may have taken down the plane. USA TODAY Network via Reuters Connect"
+          "url": "https://ichef.bbci.co.uk/ace/standard/2048/cpsprodpb/9451/live/7a525660-e7fb-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mourners attend the funeral of Palestinians who were killed in an Israeli strike, at Nasser Hospital in Khan Younis, in the southern Gaza Strip (24 November 2026)"
         }
       ],
       "saved": false,
-      "author": "Geoff Earle"
+      "author": "Ella Kipling",
+      "alsoCoveredBy": [
+        {
+          "outlet": "Times of Israel",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdmJGOUxCNVhXaVhYVmVFbkpSSFB3MGppa0syeUNFNnVrMmRxMGJWYUJJaE1nMmFnUnp1ck5YRHpCc1E2NVBaNUJKQ0NwVm4tM3VCci1mRVZJNlAyczVFU2t4YXdrem1qWGlVSE1DTE5BRExHWVZOanFBdy1tZFpyd0ludkpFdktDSEZnUDBXclpEZkk1UUJLeUhMS3RtMWUwWXJrTE02NnNUSDdVUTdKczkyWQ?oc=5"
+        }
+      ]
     },
     {
-      "id": "news-geopolitics-20261206-24cb019b",
+      "id": "news-geopolitics-20261206-d3a76c58",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
       "source": "The Guardian",
       "readMin": 3,
       "spectrum": "left",
-      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
-      "title": "US executes Fort Hood shooter by military firing squad",
-      "dek": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courts Nidal Hasan, the Fort Hood shooter who was convicted of killing 13 people and wou…",
-      "content": "A memorial to the victims of the Fort Hood shooting, where 13 people were killed by Nidal Hasan in 2009. Photograph: Joe Raedle/Getty Images View image in fullscreen A memorial to the victims of the Fort Hood shooting, where 13 people were killed by Nidal Hasan in 2009. Photograph: Joe Raedle/Getty Images Capital punishment US executes Fort Hood shooter by military firing squad Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courts\n\nNidal Hasan, the Fort Hood shooter who was convicted of killing 13 people and wounding 32 others, has been executed in a hail of bullets in the first US military firing squad in 81 years.\n\nHasan went to his death – hotly pursued by the US defense secretary, Pete Hegseth – inside the same military base where he carried out his attack. The condemned man, wearing a burgundy jumpsuit, was strapped tightly to a makeshift execution chair located in the open air inside Fort Hood, according to a pair of media witnesses.\n\nFourteen soldiers in full dress uniform voluntarily participated in the firing squad, including one female. Hasan had a black hood placed over his head and was read the charges against him before the execution order came down.\n\nAt 1.14pm local time, the commanding officer called out “Ready, aim, fire” – and shots rang out in unison. All 14 soldiers, located about 15ft away from the prisoner, were equipped with M110 Sass sniper rifles with scopes.\n\nFour soldiers were armed with live ammunition, while the remainder fired blanks.\n\nView image in fullscreen A plaque inside the National Mounted Warrior Museum at Fort Hood with images of the people killed in the 2009 attack, on Saturday in Killeen, Texas. Photograph: Jon Cherry/AP A minute after the shots were fired a doctor came out and used a stethoscope to check Hasan’s heart and neck for a pulse. The army said the prisoner was pronounced dead at 1.17pm local time after a “lawful execution by firing squad”.\n\nThe execution is bound to mark a turning point for the US military and for capital punishment in America. It was the first time since 1965 that the military executed any service member sentenced to death by a court martial.\n\nThe record book stretched back even further for the last time that a soldier was shot to death. The second world war deserter, Eddie Slovik, 24, was the last to face a US military firing squad, in a French village in 1945.",
-      "image": "https://i.guim.co.uk/img/media/6235349fe3894b1504088a3c498c11ad9388f465/394_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3e1eaf57c1ce71c20110695da5067506",
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/06/uk-israeli-settlement-sanctions-pro-palestinian-experts-ed-miliband",
+      "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
+      "dek": "Foreign secretary urged to bring in general ban on financing of settlements instead of sanctions on individual entities The UK’s flagship plans to deter Israeli settlement expansion in the West Bank w…",
+      "content": "An Israeli settler building an outpost in the occupied West Bank, using a large Likud election poster bearing the image of Donald Trump. Photograph: Ohad Zwigenberg/AP View image in fullscreen An Israeli settler building an outpost in the occupied West Bank, using a large Likud election poster bearing the image of Donald Trump. Photograph: Ohad Zwigenberg/AP Foreign policy UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband Foreign secretary urged to bring in general ban on financing of settlements instead of sanctions on individual entities\n\nThe UK’s flagship plans to deter Israeli settlement expansion in the West Bank will not have the intended impact and need to be redrafted, pro-Palestinian sanctions experts have told the foreign secretary.\n\nEd Miliband announced the groundbreaking sanctions on unlawful settlements in September when he said the UK government accepted a 2024 international court of justice ruling that the Israel occupation of Palestine was unlawful.\n\nMiliband has since imposed sanctions on eight entities involved in constructing settlements, using UK human rights laws. He told the foreign affairs select committee last week that further detailed proposals would be published in the spring banning trade in goods to the UK from the Israeli settlements.\n\nMiliband stressed to MPs that he intended that the sanctions would extend to services, including banking, but this appears to involve imposing them only on individual entities, and not a broader ban on financing settlements.\n\nHe underlined that the policy was not intended to deter any UK trade with “green line” Israel – meaning within the border separating pre-1967 Israel from the occupied Palestinian territories.\n\nView image in fullscreen Ed Miliband speaking to his French counterpart, Jean-Noel Barrot, at a meeting in Paris on Friday. Photograph: Campione Gregoire/Abaca/Shutterstock The shape of the UK anti-settlement sanctions is deemed critical because it is a trailblazer in Europe, and also potentially for the US Democrats as they consider their policy towards Israel.\n\nSome UK diplomats would prefer Miliband to go slow on the new sanctions to encourage a potential new Israeli government led by Gadi Eisenkot to end the settlement expansion. But polls show the sanctions are popular with the British public, and Miliband has said the policy has enhanced the UK’s standing with the global south.\n\nIn submissions to the Foreign Office from an expert coalition including Amnesty International, the legal NGO Global Echo and US sanctions experts, concern has been expressed that the chosen sanctions regime may not prove impactful. They say instead of targeting identified entities, it would be better to place a general ban on the financing of settlements.",
+      "image": "https://i.guim.co.uk/img/media/ed06d0b6f45e3b2f6ea34bd9817ce31b61f01e16/898_0_4518_3614/master/4518.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7e6322dc725985820d1bce894b8a08cf",
       "gallery": [
         {
-          "url": "https://i.guim.co.uk/img/media/5ae3545bc7694ba8d18732e9e1464fa681622b66/0_0_7989_5326/master/7989.jpg?width=445&dpr=1&s=none&crop=none",
-          "alt": "A plaque inside the National Mounted Warrior Museum at Fort Hood with images of the people killed in the 2009 attack, on Saturday in Killeen, Texas. Photograph: Jon Cherry/AP"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/fd65c9fdfb88caaabdf3f17534962f084cb37927/0_0_3953_2635/master/3953.jpg?width=445&dpr=1&s=none&crop=none",
-          "alt": "Visitors walk past flowers left at the Fort Hood November 5 memorial on Saturday in Killeen, Texas. Photograph: Eric Gay/AP"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/c763e19227139d05056ca5d30a74b35a13768d57/0_0_5315_3544/master/5315.jpg?width=445&dpr=1&s=none&crop=none",
-          "alt": "US Army retired Staff Sgt Alonzo Lunsford Jr, a survivor of the 2009 Fort Hood attack, with his son Alonzo Lunsford III at a news conference at Fort Hood on Saturday. Photograph: Jon Cherry/AP"
+          "url": "https://i.guim.co.uk/img/media/b9db921beddcd8eac6f4ea5c5069d4b27971901a/0_0_3801_2532/master/3801.jpg?width=445&dpr=1&s=none&crop=none",
+          "alt": "Ed Miliband speaking to his French counterpart, Jean-Noel Barrot, at a meeting in Paris on Friday. Photograph: Campione Gregoire/Abaca/Shutterstock"
         }
       ],
       "saved": false,
-      "author": "Ed Pilkington",
-      "alsoCoveredBy": [
-        {
-          "outlet": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "CBC World",
-          "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss"
-        },
-        {
-          "outlet": "Times of Israel",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYUhLcGo0ZkYycGhWbWRYRWtPc3U1dlRZa2x5TzRoNHo5MnVZLUd4Z0NYM09xOHhpZGxkZHdSeFlVYmUtTVhXSFRJZWxiQl9RN2h6cWpxa3h2Y1VZVU5YcjhSYzRtQUJTVFRUZU1BYzE5RHFvQjJpN3AxQjZreXhNdE1NYVVMV19Gd3lEUktnX2lObVA5b3ZOTDJMMTh0WEhwbnV2SU5mOXFRMHhLRlduZtIBtgFBVV95cUxPdmpKbjM5bWJfemVQdXlfbG1KOFZmczE2OXFUR0N3X3ZFQ1VEVVU4REVvQ3ZHdGJGdkFsblBTczZkRzRwNVp2V21wbEtDRC1ybjY5VUFIa01pcGtVaWNpZ0UyX05yRlBwbExBQmtHTVBDYnpyamVaclJjdDI4RVRScUh6MGMyVFJwS3N3dFJvVDFNaTdMRFVSSXRJcnhEWGNvYnk0U1RWR0k5WE56MlJ4dEFZenh6Zw?oc=5"
-        }
-      ]
+      "author": "Patrick Wintour"
     },
     {
-      "id": "news-geopolitics-20261206-7b171ff2",
+      "id": "news-geopolitics-20261206-a59697e2",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
-      "source": "The Hindu",
-      "readMin": 3,
-      "spectrum": "left",
-      "sourceUrl": "https://www.thehindu.com/news/national/bjp-trying-to-establish-dictatorship-in-india-congress-chief-mallikarjun-kharge/article71780671.ece",
-      "title": "BJP wants to draw new map of India through delimitation: Kharge",
-      "dek": "Congress president says the BJP had spent thousands of crores of rupees to create divisions in the Opposition parties and secure a majority to pass the delimitation Bill in Parliament",
-      "content": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nThe View From India Looking at World Affairs from the Indian perspective.\n\nFirst Day First Show News and reviews from the world of cinema and streaming.\n\nToday's Cache Your download of the top 5 technology stories of the day.\n\nData Point Decoding the headlines with facts, figures, and numbers\n\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\n\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\n\nCongress president Mallikarjun Kharge on Saturday (December 5, 2026) accused the ruling Bharatiya Janata Party (BJP) at the Centre of attempting to draw a “new map” of India through delimitation. “The BJP will redraw constituencies to secure electoral gains and establish a dictatorship by retaining power indefinitely,” he said.\n\n“By using delimitation as a tool, they want to go for ‘one party, one nation’... What [Benito] Mussolini did in Italy and [Adolf] Hitler did in Germany, these people are doing here,” Mr. Kharge said while addressing a rally of party workers and newly elected representatives of Panchayati Raj institutions at Bada Padampura near Jaipur.\n\nMr. Kharge said the BJP had spent thousands of crores of rupees to create divisions in the Opposition parties and secure a majority to pass the delimitation Bill in Parliament. Injustice had already been done in Assam and Jammu and Kashmir during the delimitation of Assembly constituencies, he added.\n\nThe Congress president called for the determination of seats reserved for Scheduled Castes and Scheduled Tribes on the basis of the 2027 Census figures instead of the 2011 data. He also questioned why the women’s reservation legislation was not brought into effect immediately after it was passed in Parliament back in 2023.\n\nMr. Kharge accused Prime Minister Narendra Modi of selling public assets built by the previous Congress governments, including those established during Jawaharlal Nehru’s tenure. “Mr. Modi is favouring a handful of industrialists. The BJP receives money from them and uses it to fight elections. They want to retain power by any means,” he said.\n\nHe said the Congress had launched welfare measures without concerning itself with votes by mentioning the Food Security Act, MGNREGA and the Right to Education Act. All of this was done in the interest of the nation, as the Congress wanted to feed the hungry, provide education to those deprived of it, and give jobs to the unemployed, he said.",
-      "image": "https://th-i.thgim.com/public/newsletter/the-evening-wrap/mev7iw/article71780751.ece/alternates/LANDSCAPE_1200/thvli%20Mallikarjun%20Kharge.jpg",
-      "gallery": [],
-      "saved": false
+      "source": "NY Post",
+      "readMin": 2,
+      "spectrum": "right",
+      "sourceUrl": "https://nypost.com/2026/12/05/world-news/hamas-used-gaza-humanitarian-aid-warehouse-as-base-for-waging-war-against-israeli-forces-video/",
+      "title": "Hamas used Gaza humanitarian aid warehouse as base for waging war against Israeli forces: video",
+      "dek": "Exclusive GoPro footage shows Hamas terrorists using a Gaza humanitarian aid warehouse containing World Central Kitchen supplies as a combat base.",
+      "content": "Exclusive GoPro footage obtained by Fox News Digital shows Hamas terrorists engaged in combat against Israeli forces while using a humanitarian aid warehouse in the Gaza Strip as a military base.\n\nThe footage comes to light as the United Nations continues to press Israel to increase the flow of humanitarian aid into Gaza, raising questions about the exploitation of humanitarian infrastructure by Hamas and the international community’s efforts to prevent it.\n\nDespite ongoing efforts by the Board of Peace to implement President Trump’s comprehensive peace plan for Gaza, Hamas continues to maintain an armed presence in the enclave.\n\nIn a statement posted on Thursday, the Board of Peace expressed concern over allegations that Hamas was exploiting the suffering of Palestinian civilians amid worsening winter conditions. “If true, this is both harrowing and wholly unacceptable,” the board said, calling on Hamas to allow the unimpeded delivery of critical supplies and services in accordance with its commitments under Trump’s peace plan.\n\nThe footage, said to be filmed by the terrorists themselves, shows armed operatives handling and firing multiple weapons while using the warehouse as a base for combat operations. Boxes bearing the World Central Kitchen logo and the words “Humanitarian aid” can be seen inside the facility.\n\nAccording to the Israel Defense Forces (IDF), the footage was recorded in May 2025 and recovered from a GoPro camera in eastern Rafah in November 2025.\n\nThe warehouse also contained a shaft leading to an underground tunnel , according to the Israeli military, which said the facility served both as a base for launching attacks against Israeli soldiers and as a shelter for terrorists.\n\n“The terrorists used the warehouse as a base of operations, exiting it to engage in combat and fire at IDF soldiers,” the IDF said in a statement.\n\nThe presence of World Central Kitchen-branded boxes inside the warehouse does not establish that the organization operated the facility or was aware of its use by terrorists.\n\nIndeed, a spokesperson for the group told Fox News Digital that, “Excerpts from the video you supplied have been circulating on social media for over a year. World Central Kitchen left the warehouse depicted in March of 2025 when Rafah was evacuated due to increased conflict therefore we were no longer using it in May of 2025 when this video was filmed.",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151158348.jpg?quality=75&strip=all&w=1200",
+      "gallery": [
+        {
+          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/exclusive-video-shows-hamas-terrorists-151158352.jpg?w=1024",
+          "alt": "Video provided by the Israel Defense Forces shows Hamas militants using a Gaza aid warehouse as a military base. Israel Defense Forces"
+        },
+        {
+          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/exclusive-video-shows-hamas-terrorists-151158356.jpg?w=1024",
+          "alt": "A Hamas terrorist firing a weapon inside of the warehouse. Israel Defense Forces"
+        },
+        {
+          "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/exclusive-video-shows-hamas-terrorists-151158354.jpg?w=1024",
+          "alt": "A Hamas terrorist operates inside a Gaza aid warehouse being used as a military base, in video released by the Israel Defense Forces. Israel Defense Forces"
+        }
+      ],
+      "saved": false,
+      "author": "Fox News"
     },
     {
-      "id": "news-tech-20261206-6bc95071",
+      "id": "news-tech-20261206-1342880e",
       "edition": "morning",
       "featured": false,
       "category": "Tech & AI",
       "source": "The Verge",
-      "readMin": 2,
+      "readMin": 3,
       "spectrum": "",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "dek": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
-      "content": "Two of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography.\n\nTwo of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography.\n\nOpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards.\n\nIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.\n\nOpenAI and Anthropic note that the US is not the only country with AI research labs, and are taking the threat seriously enough that they’re speeding their own migration to post-quantum cryptography, “from several years out to the first half of 2027.” The companies also said they are further tightening security around their bleeding-edge models, will not share their discovery methods, and are tightening guardrails on their commercial models.\n\nWhile both OpenAI and Anthropic insist that these fundamental flaws in our current cryptography systems do not pose an “immediate threat to the public,” the NSA pointed out that it is likely some bad actors are likely already collecting encrypted information that could be decrypted at a later date, exposing sensitive data.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-      "gallery": [],
+      "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "dek": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron.",
+      "content": "A former self-driving exec thinks we’ve built robots the wrong way, and that AI trained on video can fix it.\n\nWe have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.\n\nOliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software.\n\nAs Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing. After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video data he wanted at a rate of $100 per hour of video, which apparently is quite high. It was a remarkable scene.\n\nOf course, I also had a lot of questions about what it might mean to build robots like this. There’s the obvious Terminator scenario, but also more prosaic safety and alignment concerns, especially for robots in the home.\n\nI also wanted to know where the compute for these robots would live, what other kinds of technologies we’d need to invent to make this work, and whether any of this is possible in our current political climate given that most of the world’s robots are currently made in China.\n\nOliver was game to go deep on all of it. We ended by talking about what a computer might even look like in five years. It was some real Decoder stuff.\n\nThis interview has been lightly edited by length and clarity.\n\nHey, everybody. I am very excited to welcome to the stage Oliver Cameron, the CEO of Odyssey.\n\nWhen are the robots going to take all of our jobs? Hard to put a timeline. I come from driverless cars.\n\nWe got into a lot of trouble putting dates on things. But I guess one way to look at it would be to look at the data sets that these models are training on and say, “If you were to inspect 10,000 feet, all these data sets, what tasks are these models learning?” I guess if you looked enough at all those tasks, you’d probably assume it’s going to happen pretty soon.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+      "gallery": [
+        "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24792604/The_Verge_Decoder_Tileart.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+      ],
       "saved": false,
-      "author": "Terrence O'Brien"
+      "author": "Nilay Patel"
     },
     {
-      "id": "news-quantum-20261206-bb048713",
+      "id": "news-quantum-20261206-0192fd25",
       "edition": "morning",
       "featured": false,
       "category": "Quantum & Physics",
       "source": "ScienceDaily Physics",
-      "readMin": 3,
+      "readMin": 2,
       "spectrum": "",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261111005855.htm",
-      "title": "Tiny flaws in diamonds could unlock a quantum computing revolution",
-      "dek": "Scientists have discovered a faster way to identify diamond-based materials that could power quantum computers and sensors at room temperature.",
-      "content": "A new computational technique could accelerate the search for diamond materials capable of powering future quantum computers and highly sensitive sensors. Developed by a researcher at the U.S. Department of Energy's (DOE) Princeton Plasma Physics Laboratory (PPPL), the method makes it much easier to identify promising materials for quantum technology, potentially opening the door to advances across many areas of science.\n\nThe approach has already revealed new candidates for quantum computing and sensing applications. The findings were recently published in ACS Central Science and have attracted attention from other researchers in the field.\n\nOne of the biggest challenges in developing quantum technology is finding materials that can maintain delicate quantum states under practical conditions. Many candidates require extremely low temperatures to function reliably. Diamond materials stand out because certain quantum properties can remain useful even at room temperature.\n\nThis capability could help advance technologies that are important to national research priorities and the development of next-generation computing. Quantum sensors promise levels of sensitivity and precision beyond those of conventional instruments, while quantum computers could eventually solve certain extraordinarily complex problems much faster than today's most powerful supercomputers.\n\nWhy Imperfect Diamonds Could Be the Key to Quantum Computing\n\nAlthough diamonds are made of carbon atoms, a flawless diamond crystal is not enough to create a useful quantum computing system. The key lies in tiny irregularities within the crystal structure.\n\nThese imperfections, known as defects, can occur when a carbon atom is absent from its normal position, when another element replaces a carbon atom, or when both changes occur together. The atoms surrounding these defects can form qubits, the basic units used to store and process quantum information in quantum computers and sensors.\n\nFinding the most useful defects, however, has been difficult. Accurately modeling their quantum behavior traditionally requires enormous computational resources, making it challenging to evaluate large numbers of possible candidates.\n\nMark Martirez, a staff research scientist at PPPL, developed a way to dramatically reduce the complexity of these calculations. Instead of simulating a much larger diamond structure, he isolates a small region containing just 16 to 30 atoms around a defect.\n\nBy \"carving out\" this tiny atomic cluster and treating it like a separate molecule, Martirez can use powerful computational methods that chemists have spent decades refining. These established techniques make it possible to analyze the quantum properties of diamond defects much more efficiently without sacrificing the high level of accuracy needed for the calculations.",
-      "image": "https://www.sciencedaily.com/images/1920/pink-diamond.webp",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "title": "The same physics that holds matter together could be driving the universe apart",
+      "dek": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation.",
+      "content": "For almost 30 years, physicists have been searching for an explanation for one of the greatest mysteries in modern science: What is causing the expansion of the universe to accelerate?\n\nThe phenomenon is attributed to dark energy, a mysterious component that makes up roughly 70 percent of the universe's total energy. Despite its enormous influence on the evolution of the cosmos, its nature and origins remain unknown. Numerous theories attempt to explain dark energy by introducing hypothetical particles or fields, but none of these proposed additions to physics have been experimentally detected.\n\nNow, scientists at the University of British Columbia (UBC) and the University of Sheffield have proposed a strikingly different explanation. They suggest that dark energy could arise from the very same physics responsible for holding atomic nuclei together. Their findings, published in the Astrophysical Journal , raise the possibility that the answer to this cosmic mystery already exists within the Standard Model of particle physics.\n\nAt the heart of the new proposal is a fundamental theory known as quantum chromodynamics (QCD). This established branch of particle physics describes the strong nuclear force, which binds elementary particles called quarks together to form protons and neutrons.\n\n\"Our theoretical framework suggests no new particles may be required at all,\" says Professor Ariel Zhitnitsky, with Physics and Astronomy at UBC, whose theoretical ideas laid the foundation for the paper. \"The characteristic energy scale predicted from the QCD vacuum and gravity comes out close to the observed dark-energy scale today without having to introduce an ad hoc new field or new parameter.\"\n\nAdds UBC Professor Ludovic Van Waerbeke: \"The most striking result is that the observed dark-energy scale emerges naturally from known physical constants, without the need for any additional fitting parameters.\"\n\nAlthough space may appear empty, at the quantum level it is filled with fluctuating fields and energy. According to QCD, the vacuum also possesses intricate structural features known as topological properties, which can have effects across enormous distances.\n\nThe UBC researchers suggest that this underlying quantum structure changes its response as the universe expands over time. Their calculations indicate that the resulting shift in energy could be sufficient to account for cosmic acceleration, eliminating the need to introduce hypothetical fundamental particles.\n\nResearchers at the University of Sheffield helped evaluate whether this theoretical explanation was consistent with recent cosmological observations.",
+      "image": "https://www.sciencedaily.com/images/1920/astrophysics-atomic-physics.webp",
       "gallery": [],
       "saved": false
     },
