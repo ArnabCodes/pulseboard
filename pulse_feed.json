@@ -1,111 +1,101 @@
 {
-  "generated_at": "2026-12-29T02:07:59Z",
+  "generated_at": "2026-12-29T11:54:11Z",
   "stories": [
     {
-      "id": "news-geopolitics-20261229-30dcb8c5",
+      "id": "news-geopolitics-20261229-e2495a5e",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
-      "source": "CBC World",
-      "readMin": 2,
+      "source": "The Guardian",
+      "readMin": 3,
       "spectrum": "left",
-      "sourceUrl": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss",
-      "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
-      "dek": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister …",
-      "content": "Palestinians carry a stretcher along a narrow passage between rubble and damaged buildings following a reported Israeli strike in the Al-Saftawi area north of Gaza City on Saturday. (Ramez Habboub/AFP/Getty) The Associated Press Dec. 28, 2026 · Updated yesterday The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.\n\nIsrael says that it is targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional attacks.\n\nThe war began with the Hamas-led attack on southern Israel on Oct. 7, 2023, that killed around 1,200 people and in which 251 others were taken hostage, according to Israeli tallies. It was the deadliest attack inside Israel in the country's history.\n\nA ceasefire took effect in October 2025 and 1,850 Palestinians have been killed in Gaza since then, according to the Gaza Health Ministry.\n\nThe ministry, part of the Hamas-led government, is staffed by medical professionals and maintains detailed records viewed as generally reliable by United Nations agencies and independent experts. It doesn't distinguish between civilians and militants, but says women and children make up around half those killed.\n\nThe 75,000th fatality of the war was a 43-year-old nurse at Rantisi Hospital named Anwar Abu Riala who was shot on Monday in the northern part of Gaza City, according to the Health Ministry. The Israeli military did not immediately comment.\n\nIsrael's military said its troops operating in the northern Gaza Strip identified a suspect who crossed the so-called yellow line, the boundary to which Israeli troops withdrew under the ceasefire deal with Hamas, and was engaging in suspicious activity.\n\nFollowing the identification, the troops fired toward the suspect. The incident is under review, the military said.\n\nFive Israeli soldiers have been killed since the ceasefire began.\n\nEisenkot's government took office on Dec. 10 and has said that it will co-operate with the 20-point U.S. ceasefire plan for Gaza, which had stalled under the previous government. The previous prime minister, Benjamin Netanyahu, wanted Hamas disarmed before anything else, including reconstruction.\n\nEisenkot has said that Hamas must be disarmed and Gaza demilitarized in the next 18 months, and Israeli forces will be in Gaza until then \"with very significant force.\"",
-      "image": "https://i.cbc.ca/ais/92f66585-f6d1-4458-9f9b-d3f58b8b335a,1798462753395/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C209%2C4025%2C2264%29%3BResize%3D620",
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
+      "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+      "dek": "In today’s newsletter: After US air strikes on Cuba’s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack Good morni…",
+      "content": "Good morning. Across the world, thousands of people have been out on the streets to protest against, once more, the military actions of the United States. Holding “Hands off Cuba” signs, or in some cases, burning American flags, demonstrators from Berlin to Bogotá have rallied to condemn airstrikes on Havana, where US fighter jets dropped 32 bombs in the early hours of Monday.\n\nPresident Donald Trump described the US attack on Cuba, the most significant since the failed Bay of Pigs invasion of 1961, as a “flawless performance”, and later warned “as we did with Iran … we may go all the way”. He also advised French president Emmanuel Macron – just one of a host of world leaders to suggest the strikes may violate international law – to instead “focus on the French Revolution which seems to be taking place as we speak”.\n\nAs crowds of Cuban exiles opposed to the country’s authoritarian communist regime celebrated in Miami’s Little Havana on Monday, just 90 miles south, Cubans were coming to terms with a strike that had been anticipated for at least a year, as they struggle through the deepening humanitarian crisis prompted by the US cutting off fuel supplies to the island last January.\n\nUS | Donald Trump has warned the US “ may go all the way ” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action.\n\nSerbia | Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists.\n\nBangladesh | Ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile.\n\nNorthern Ireland | The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland who wish to leave the UK, after Ireland’s incoming taoiseach said he would step up planning for reunification.\n\nIsrael | A judge has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him to remain detained without charges or trial in harsh conditions.\n\nView image in fullscreen Military personnel inspect the damage at a shipyard hit by US strikes in Havana. Photograph: Ramón Espinosa/AP As dawn broke over Cuba on Monday, the first clear images emerged of the damage done to the naval shipyard and military warehouse in Havana Port by US Southern Command bombers. Confirming the “precision strike”, Trump said it had destroyed an “offensive drone and missile program” that could have been used against the US. The Cuban president, Miguel Diaz-Canel, immediately rejected that claim, and said that while his country would do “everything possible to avoid a military escalation,” its armed forces were nonetheless “fully combat-ready and prepared to repel any aggression”.",
+      "image": "https://i.guim.co.uk/img/media/cc5359251a9ae2d924e476ba1429dd9d8af20446/28_0_4359_3490/master/4359.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=86c46974afb123bd8f9feb20790f1d3f",
       "gallery": [
-        "https://i.cbc.ca/ais/0b8afb48-ddc9-45e7-b52b-7487117bae4b,1791418790447/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
+        {
+          "url": "https://i.guim.co.uk/img/media/cfc117de7f7222b8c44ffd9edf152d0172f96b7a/0_0_5616_3744/master/5616.jpg?width=445&dpr=1&s=none&crop=none",
+          "alt": "Military personnel inspect the damage at a shipyard hit by US strikes in Havana. Photograph: Ramón Espinosa/AP"
+        }
       ],
-      "saved": false
+      "saved": false,
+      "author": "Libby Brooks"
     },
     {
-      "id": "news-geopolitics-20261229-e8bf6f8f",
+      "id": "news-geopolitics-20261229-3aeb263b",
+      "edition": "morning",
+      "featured": false,
+      "category": "Geopolitics & Global",
+      "source": "The Hindu",
+      "readMin": 3,
+      "spectrum": "left",
+      "sourceUrl": "https://www.thehindu.com/news/cities/chennai/chennai-records-third-highest-number-of-road-accidents-in-india/article71835499.ece",
+      "title": "India’s ignominious top three: Chennai ranked third in road accidents; Delhi holds the top slot; Bengaluru just shy of the pinnacle",
+      "dek": "According to a report released by the Ministry of Road Transport and Highways, in 2025, Chennai recorded 503 deaths due to accidents on its roads.",
+      "content": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nThe View From India Looking at World Affairs from the Indian perspective.\n\nFirst Day First Show News and reviews from the world of cinema and streaming.\n\nToday's Cache Your download of the top 5 technology stories of the day.\n\nData Point Decoding the headlines with facts, figures, and numbers\n\nHealth Matters Ramya Kannan writes to you on getting to good health, and staying there\n\nThe Hindu On Books Books of the week, reviews, excerpts, new titles and features.\n\nIn this accident on the Bengaluru-Chennai Expressway in September this year, four members of a family were killed and three others injured.\n\nThis is not a ranking to be proud of. Chennai has the dubious distinction of recording the third highest number of road accidents among 50 Indian cities with populations of one million or more in 2025. This is according to a report released by the Ministry of Road Transport and Highways recently. Delhi and Bengaluru are way above Chennai in terms of numbers and are ranked first and second, respectively. Smaller cities such as Malappuram in Kerala, Indore and Jabalpur in Madhya Pradesh, Bhopal and Jaipur, and metros Hyderabad and Kochi are among others in the top, in the category of cities with 10 million-plus population.\n\nThe wreckage of a car involved in a road accident along the Dwarka Expressway in New Delhi on December 8, 2026. | Photo Credit: -\n\n‘Road Accidents in India’ is a publication brought out by the Transport Research Wing (TRW) of the Ministry of Road Transport and Highways (MoRTH) on a calendar year basis. The data for the publication is collected from the police departments of states and union territories and million-plus cities in prescribed formats, and the formats are designed to collect data on various aspects of road accidents, persons killed, and persons injured.\n\nLook closer at the table, and one will see Chennai’s record in number of road accidents and number of injured have gotten worse from the previous year.\n\nIn 2024, Chennai was in the number five position with 3,762 accidents recorded; the same in 2025 saw an increase of 354, and its ranking increased to a grim third.\n\nThe number of persons killed in accidents hovers in the 500s, and the ranking stands at 10 for the second year. With respect to the number of persons injured, the data shows a slight increase, and its ranking is going from four to three this year.",
+      "image": "https://th-i.thgim.com/public/incoming/gouazs/article71837488.ece/alternates/LANDSCAPE_1200/Bengaluru-recorG9SGUCU2U.3.jpg.jpg",
+      "gallery": [],
+      "saved": false,
+      "author": "Liffy Thomas"
+    },
+    {
+      "id": "news-geopolitics-20261229-e1a16d94",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
       "source": "The Guardian",
       "readMin": 2,
       "spectrum": "left",
-      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-      "title": "Israeli court upholds detention of Palestinian peace activist without trial",
-      "dek": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions A judge in Israel has rejected an attempt to overturn a six-month administrative detention orde…",
-      "content": "Protesters outside the district court in Jerusalem call for the release of Tounsi at a previous hearing in November. Photograph: Quique Kierszenbaum/The Guardian View image in fullscreen Protesters outside the district court in Jerusalem call for the release of Tounsi at a previous hearing in November. Photograph: Quique Kierszenbaum/The Guardian Israel Israeli court upholds detention of Palestinian peace activist without trial Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions\n\nA judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him to remain detained without charges or trial in harsh conditions.\n\nThe arrest last month of Tounsi, on suspicion of a connection to a terrorist act, triggered protests from civil society groups who said his detention was part of a nationwide anti-Arab crackdown.\n\nTounsi, a 26-year-old Hebrew University student from East Jerusalem, has been deeply involved in initiatives to build better relations between Palestinian and Jewish communities in Israel .\n\nNasser Odeh, Tounsi’s lawyer, said neither Tounsi nor his legal team had been shown any evidence used to justify his continued detention.\n\nOdeh said earlier this month that Tounsi was being held under harsh conditions at Megiddo prison in northern Israel, without adequate clothing, hygiene supplies or food.\n\nOn Sunday, Daphne Barak-Erez, a supreme court judge, upheld the approval by Jerusalem district court of a six-month administrative detention order, meaning Tounsi can be held without trial or the presentation of evidence until May next year.\n\nView image in fullscreen Tounsi seen through a CCTV screen during a previous hearing in November. Photograph: Quique Kierszenbaum/The Guardian Tounsi’s detention was “not rooted in any way” in his political or social activity, Barak-Erez wrote in her judgment, adding that classified intelligence she had been shown suggested Tounsi intended to engage in “concrete military activity indicating a clear and immediate threat to regional and national security”.\n\nOdeh said Sunday’s decision “further deepens the grave infringement of [Tounsi’s] right to a fair trial, an infringement inherent in the very use of the illegitimate practice of administrative detention”.\n\nThe order to detain Tounsi was signed by Israel Katz, the defence minister in the previous government led by Benjamin Netanyahu, which was ousted after an election in October.",
-      "image": "https://i.guim.co.uk/img/media/34c1d5bee5056f33533a686d90568377eef013d6/312_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cd2caa74e6001c02c7a35cc572856b1a",
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "dek": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbo…",
+      "content": "The aftermath of Israel’s strike on the village of Nabi Chit in the eastern Bekaa valley. Photograph: AFP/Getty Images View image in fullscreen The aftermath of Israel’s strike on the village of Nabi Chit in the eastern Bekaa valley. Photograph: AFP/Getty Images Israel Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander\n\nIsrael has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month.\n\nTwo airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents to move at least 300 metres away from what it said were Hezbollah facilities.\n\nIsraeli military officials said targets on Sunday included a weapons storage facility and ⁠what it described as “components within a military site used by the Hezbollah terrorist organisation, which was previously used for missile production”.\n\nView image in fullscreen A destroyed vehicle amid the rubble after Israeli airstrikes targeted a site in Nabi Chit. Photograph: AFP/Getty Images The Bekaa valley has ‌been a regular target for Israeli strikes, including earlier this month when the Israeli military said it had struck Hezbollah’s underground infrastructure there.\n\nSamira al-Qaq, who lives locally, told Agence France-Presse that she was tidying her home when the warning came for her building. “We are unarmed, living peacefully in our homes. Why is Israel targeting us?” she asked.\n\nOn Saturday a strike south of Beirut killed Mohammed Ali Sharf , known as Abu Issa, Hezbollah’s military ⁠commander, and was the closest strike to the Lebanese capital since a ceasefire agreed in June took effect.\n\nIsrael carries out airstrikes and demolitions on a near-daily basis in violation of the ceasefire but generally in or along the “security zone” it occupies in south Lebanon.\n\nView image in fullscreen Thousands attend the funeral of Mohammed Ali Sharf, AKA Abu Issa, in Beirut on 27 December. Photograph: Houssam Shbaro/Anadolu/Getty Images The US-backed Lebanese president, Joseph Aoun, said the attacks this weekend constituted “a dangerous escalation and a flagrant violation of Lebanon’s sovereignty and territorial integrity” and a new breach of international agreements and commitments.",
+      "image": "https://i.guim.co.uk/img/media/b55fec81ae2bf88c8955a2ff3b28498fec9a4d3c/1_19_2343_1875/master/2343.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=41b2989ad9aa839453ab7c988ae7d4d4",
       "gallery": [
         {
-          "url": "https://i.guim.co.uk/img/media/2a24051caa6582ebbeefad68e096f0b41c2ba64b/0_0_4780_3187/master/4780.jpg?width=445&dpr=1&s=none&crop=none",
-          "alt": "Tounsi seen through a CCTV screen during a previous hearing in November. Photograph: Quique Kierszenbaum/The Guardian"
+          "url": "https://i.guim.co.uk/img/media/531d151d22f5669d890db581f7ed20b6343d90d5/414_0_2545_2037/master/2545.jpg?width=445&dpr=1&s=none&crop=none",
+          "alt": "A destroyed vehicle amid the rubble after Israeli airstrikes targeted a site in Nabi Chit. Photograph: AFP/Getty Images"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/0b8c77cdb9b228bcb0847842e56176254914a0f2/81_44_8135_5344/master/8135.jpg?width=445&dpr=1&s=none&crop=none",
+          "alt": "Thousands attend the funeral of Mohammed Ali Sharf, AKA Abu Issa, in Beirut on 27 December. Photograph: Houssam Shbaro/Anadolu/Getty Images"
         }
       ],
       "saved": false,
       "author": "Jason Burke"
     },
     {
-      "id": "news-geopolitics-20261229-41475968",
-      "edition": "morning",
-      "featured": false,
-      "category": "Geopolitics & Global",
-      "source": "BBC World",
-      "readMin": 3,
-      "spectrum": "center",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "dek": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-      "content": "Image source, AFP via Getty Images Image caption, Sheikh Hasina waves at the Petrapole-Benapole border crossing during her dramatic attempt to return home on Monday\n\nJust when there were tentative signs of a reset with Dhaka, Sheikh Hasina's dramatic attempt to return home has threatened to derail it.\n\nThe ousted prime minister failed to cross the border on Monday, but managed to turn what might have been a question of extradition and accountability into a political spectacle - with India, once again, at its centre.\n\nStanding at the Petrapole border crossing in India, Hasina spoke to reporters twice, demanding: \"Why can I not be allowed to enter my own country?\"\n\nThe 79-year-old, who fled to India in August 2024 after a student-led uprising ended her 15-year rule, returned to the Indian side after the attempted crossing failed.\n\nBut she had made her point. Her son, Sajeeb Wazed, subsequently told Reuters that another attempt was unlikely , external until Bangladesh's government changed.\n\nImage source, AFP via Getty Images Image caption, Sheikh Hasina's attempt to enter Bangladesh was covered live by many different broadcasters and platforms around the world\n\nThe political significance of the episode lies less in the failed crossing than in the change of narrative.\n\nHasina, sentenced to death in absentia for crimes against humanity over her government's deadly crackdown on protesters , has recast herself as a leader denied the right to return home.\n\nThe UN estimates that as many as 1,400 people were killed, mostly by security forces, during the uprising. Hasina rejects the conviction as politically motivated, while her trial raised questions about due process. Bangladesh, where her Awami League party is banned, says she will be arrested if she returns and has repeatedly sought her extradition from India.\n\nYet the border drama has given her a fresh political platform.\n\n\"We've seen multiple mass uprisings in recent years with unpopular leaders ousted. What makes the Bangladesh case unique is how a chastened leader bounced back so quickly to try to return. It doesn't usually work that way,\" Michael Kugelman, a senior fellow for South Asia at the Atlantic Council, told the BBC.\n\nPerhaps the more difficult question is what India hoped to achieve.\n\nDelhi has offered no public explanation of the episode. Claims that Indian agencies scripted the drama remain unsubstantiated. But Hasina has lived in India since fleeing Dhaka, and the spectacle has inevitably drawn attention to the political space she continues to enjoy there, despite Bangladesh's demands for her extradition.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1451/live/4c9f2620-031d-11f2-b8b3-d573479f85cd.jpg",
-      "gallery": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/1008/cpsprodpb/2e1d/live/76e200e0-02ac-11f2-842d-97e6dbca8917.jpg",
-          "alt": "Image caption, Sheikh Hasina waves at the Petrapole-Benapole border crossing during her dramatic attempt to return home on Monday"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/12ef/live/2532d6c0-0298-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Image caption, Sheikh Hasina's attempt to enter Bangladesh was covered live by many different broadcasters and platforms around the world"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/1008/cpsprodpb/5ac6/live/a7b763a0-02b0-11f2-842d-97e6dbca8917.jpg",
-          "alt": "Image caption, Tarique Rahman had reportedly indicated an interest in visiting India in January"
-        }
-      ],
-      "saved": false,
-      "author": "Soutik Biswas"
-    },
-    {
-      "id": "news-tech-20261229-8e412fd4",
+      "id": "news-tech-20261229-050f0c57",
       "edition": "morning",
       "featured": false,
       "category": "Tech & AI",
-      "source": "Ars Technica",
-      "readMin": 3,
+      "source": "The Verge",
+      "readMin": 2,
       "spectrum": "",
-      "sourceUrl": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "title": "2026 was the year that AI changed security forever",
-      "dek": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "content": "The good, the bad, and the hype of AI’s role in today’s security regimens.\n\nThe biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels.\n\nMuse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them. Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent .\n\nThe breadth of Muse capabilities is dizzying. The assistant can book appointments, fill out forms, handle customer service requests, make purchases, generate images, create documents, and connect to apps and services. When a task requires a tool or app that doesn’t exist, Muse can create one on the fly.\n\nFor the assistant to do any of these things, though, it first must have authenticated access to a user’s most sensitive apps and data. That means WhatsApp, email, calendar, social media accounts, and just about any other service that connects to the Internet. Because the app runs on macOS, it also requires permissions for a broad range of operating system-restricted device resources, like writing files to disk, accessing the mic and camera, and monitoring location and calendars.\n\nThe zero-day completely left some of those default macOS protections undone. With Muse installed, any terminal command—for instance, one generated through the surprisingly effective ClickFix attack campaign —could access the token that authenticated users to their Meta account. Any installed app could do the same. With possession of the token, an attacker could divert the endpoint that processed chat transcriptions. Instead of it occurring on a Meta server, it could happen on one controlled by the attacker.\n\nWith control of the endpoint, attackers could intercept user inputs to Muse. Even worse, the attacker could control the resulting output. And because Muse has access to just about every user resource, the output had the potential to do scary things. Proof-of-concept attacks Wardle developed could perform functions like writing malicious files to disk and snapping pictures, in many cases with no indication to the user.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
-      "gallery": [
-        {
-          "url": "https://cdn.arstechnica.net/wp-content/uploads/2018/10/Dang.jpg",
-          "alt": "Photo of Dan Goodin"
-        }
-      ],
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "dek": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC.",
+      "content": "Trump claims the bill will ‘damage’ US relations with China.\n\nTrump claims the bill will ‘damage’ US relations with China.\n\nPresident Donald Trump says he won’t sign an export control bill limiting China’s access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC . In a Truth Social post on Sunday , Trump writes that the new legislation is “misguided” and will do “serious damage to our relationship with China.”\n\nCongress unanimously passed the Export Controls Modernization Act of 2026 last week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang’s affair with an alleged Chinese spy. It consists of a package of rules that bans the sale of Nvidia’s most advanced Blackwell chips to China and requires the Trump administration to inform Congress when it allows AI companies to sell certain chips to China.\n\nUnder the legislation, companies must implement a security mechanism that verifies the locations of their AI chips before exporting them. Nvidia announced last month that it will require non-US neocloud customers to use its location-tracking technology to ensure its chips aren’t diverted. Additionally, the bill pushes allies to adopt similar export controls and imposes higher penalties for violations.\n\nTrump’s statement marks a reversal from his previous comments, as he told NBC News last week that he would sign the bill even though it “can cause lots of problems.” On Truth Social, Trump says the bill will decrease China’s reliance on the US for AI chips and will “greatly accelerate” their chipmaking efforts. China has threatened to retaliate against the US if the bill takes effect.\n\nEven without Trump’s signature, the Export Controls Modernization Act of 2026 can still go into effect. Bills that reach the president’s desk but don’t receive a signature after 10 days while Congress is still in session automatically become law.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "gallery": [],
       "saved": false,
-      "author": "Dan Goodin"
+      "author": "Emma Roth"
     },
     {
-      "id": "news-quantum-20261229-21c7d3f0",
+      "id": "news-quantum-20261229-d9714318",
       "edition": "morning",
       "featured": false,
       "category": "Quantum & Physics",
       "source": "ScienceDaily Physics",
       "readMin": 2,
       "spectrum": "",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
-      "title": "Strange distortions in cosmic light could unmask dark matter",
-      "dek": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects.",
-      "content": "Astrophysicists from The University of Hong Kong (HKU), in collaboration with a team led by Beijing Normal University (BNU), have developed a more realistic way to investigate whether dark matter behaves like waves. Their approach explores how ultralight dark matter, also known as \"fuzzy\" dark matter, might distort images of distant cosmic objects.\n\nFor the first time, researchers have used direct simulations of fuzzy dark matter waves in three spatial dimensions to predict the effects of gravitational lensing. The simulations predicted the positions of multiple images of a well-studied quasar more accurately than conventional modeling methods. The findings suggest that detailed observations of gravitational lensing could offer a powerful new way to investigate the true nature of dark matter.\n\nThe research was published in The Astrophysical Journal Letters .\n\nFor nearly a century, the identity of dark matter has remained one of the biggest unanswered questions in physics. Although it is estimated to account for 85% of all matter in the universe, dark matter cannot be seen directly because it neither emits nor absorbs nor reflects light. Instead, scientists infer its presence from the gravitational influence it exerts on visible matter and light.\n\nDark matter also has no established place in the Standard Model of particle physics. This widely accepted framework describes fundamental particles and three of the universe's four fundamental forces. It forms the scientific foundation for much of modern technology.\n\nOver the past decade, mounting astronomical evidence has raised the intriguing possibility that dark matter consists of particles with extraordinarily small masses. If these ultralight particles exist, they could collectively behave like waves, generating complex interference patterns much like those created when ocean waves overlap.\n\nThese patterns could leave detectable signatures in images produced by gravitational lensing. Predicted by Einstein's theory of gravity, this phenomenon occurs when a massive object bends light traveling from a more distant source. Under the right conditions, gravity acts like a cosmic lens, producing multiple distorted images of a single distant galaxy or quasar.\n\nThe research team, which includes Professor Jeremy Lim and Dr. Amruth Alfred from HKU's Department of Physics and The Hong Kong Institute of Astronomy and Astrophysics (HKIAA), investigated how gravitationally lensed images would appear if galaxies contained ultralight dark matter.\n\nTheir study marks the first time researchers have generated such predictions using direct computer simulations that realistically capture the intricate patterns of mass produced by interacting dark matter waves.",
-      "image": "https://www.sciencedaily.com/images/1920/lensing-schematic.webp",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+      "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+      "dek": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension.",
+      "content": "Deep inside a compound called sodium superoxide (NaO2), magnetism behaves almost as if only one dimension exists. Although the material itself occupies three dimensions, its magnetic interactions occur primarily along chains of oxygen molecules.\n\nNow, researchers in Japan have uncovered microscopic evidence explaining how this unusual behavior arises. They also found that when the material cools to about 34 degrees above absolute zero, neighboring electron spins appear to pair up, giving rise to an unusual nonmagnetic quantum state.\n\nThe discovery offers a closer look at the strange physics that emerges when magnetic interactions are largely confined to a single dimension. It could also help researchers explore new possibilities for quantum computing and other emerging technologies.\n\nQuantum materials have attracted growing scientific interest because their electrons can interact in ways that produce electrical and magnetic properties rarely seen in conventional materials.\n\nSome of the most intriguing examples are known as low-dimensional quantum spin systems. Spin is a fundamental quantum property of electrons that makes them behave like tiny magnets. In many familiar magnetic materials, these spins settle into predictable arrangements that extend across large numbers of atoms.\n\nWhen magnetic interactions are largely restricted to one or two dimensions, however, establishing this widespread magnetic order becomes more difficult. Under these conditions, unusual quantum states can emerge. These include spin liquids, in which spins continue to fluctuate even at extremely low temperatures, and states with a spin gap, where a minimum amount of energy is needed to produce a magnetic excitation.\n\nUnderstanding how electrons interact under these unusual conditions is helping physicists identify new forms of magnetism and investigate their potential technological uses.\n\nOne promising material for studying these effects is sodium superoxide. Its magnetism comes from unpaired electrons occupying what physicists call &pi; molecular orbitals in oxygen molecules. These orbitals describe regions of space where electrons are likely to be found.\n\nEarlier research suggested that magnetic interactions in sodium superoxide occur predominantly along a single dimension and that the material develops a spin gap. However, scientists had relatively little microscopic evidence to explain either phenomenon.\n\nTo investigate, Professor Takayuki Goto of the Faculty of Science and Technology at Sophia University, Japan, led a research team that included Mizuki Miyajima (graduate student at Okayama University at that time) and Associate Professor Takashi Kambe of Okayama University, Japan.",
+      "image": "https://www.sciencedaily.com/images/1920/abstract-atomic-material-quantum-magnetism.webp",
       "gallery": [],
       "saved": false
     },
@@ -223,87 +213,87 @@
       "imageKind": "category"
     },
     {
-      "id": "arxiv-2612.39471",
+      "id": "arxiv-2612.44489",
       "edition": "morning",
-      "tag": "NMR & Spin Control",
-      "title": "Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins",
-      "authors": "Andrea Mattioni, Jake Iles-Smith, Ahsan Nazir et al.",
+      "tag": "Coherence & Open Systems",
+      "title": "Hidden structure of decoherence fluctuations in superconducting qubits",
+      "authors": "Dominik Szczȩśniak, Katarzyna Pluta, Johann Gil et al.",
       "year": "2026",
-      "arxivId": "2612.39471",
-      "journal": "arXiv:2612.39471 [quant-ph]",
-      "url": "https://arxiv.org/abs/2612.39471",
-      "pdfUrl": "https://arxiv.org/pdf/2612.39471",
+      "arxivId": "2612.44489",
+      "journal": "arXiv:2612.44489 [quant-ph]",
+      "url": "https://arxiv.org/abs/2612.44489",
+      "pdfUrl": "https://arxiv.org/pdf/2612.44489",
       "readTime": "2 min read",
-      "tldr": "Predicting the relaxation and decoherence dynamics of molecular spins is crucial for their application in quantum technologies. While standard rate models effectively capture population decay, tracking quantum coherence during multi-phonon processes requires higher-order open quantum system formulations.",
+      "tldr": "Decoherence of superconducting qubits is governed by complex mechanisms that yield temporal fluctuations in their relaxation and dephasing properties. However, it is unclear to what extent the environmental dynamics manifest itself in these fluctuations.",
       "takeaways": [
-        "Predicting the relaxation and decoherence dynamics of molecular spins is crucial for their application in quantum technologies.",
-        "While standard rate models effectively capture population decay, tracking quantum coherence during multi-phonon processes requires higher-order open quantum system formulations.",
-        "Our model recovers the competition between one- and two-phonon spin dynamics without ad hoc regularisations, and predicts ground-state dephasing rates that are substantially slower and exhibit a different temperature dependence than previous estimates based on extensions of Fermi's golden rule."
+        "Decoherence of superconducting qubits is governed by complex mechanisms that yield temporal fluctuations in their relaxation and dephasing properties.",
+        "The analysis reveals that IBM platform exhibit pronounced decoherence fluctuations with stationary character manifested predominantly during short observational windows.",
+        "Together, these findings demonstrate that routinely measured decoherence observables may provide extended information on the underlying physical processes, allowing to probe them with open quantum systems {\\it e.g.} toward adaptive quantum error mitigation strategies."
       ],
       "matched": [
-        "spin dynamics",
         "decoherence",
         "open quantum system",
-        "master equation"
+        "coherence",
+        "qubit"
       ],
       "saved": false,
       "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1200&q=80",
       "imageKind": "category"
     },
     {
-      "id": "arxiv-2612.40018",
+      "id": "arxiv-2612.45360",
       "edition": "morning",
-      "tag": "NV & Quantum Sensing",
-      "title": "Advanced microwave control of the V2 center in 4H-SiC: multiphoton ladders, Floquet resonances and dark states",
-      "authors": "Adalbert Tibiássy, Roland Weiszmüller, László Oroszlány et al.",
+      "tag": "Coherence & Open Systems",
+      "title": "Emergence of Programmable Hydrodynamics from Qubit Decoherence",
+      "authors": "Xiantao Li",
       "year": "2026",
-      "arxivId": "2612.40018",
-      "journal": "arXiv:2612.40018 [quant-ph]",
-      "url": "https://arxiv.org/abs/2612.40018",
-      "pdfUrl": "https://arxiv.org/pdf/2612.40018",
+      "arxivId": "2612.45360",
+      "journal": "arXiv:2612.45360 [quant-ph]",
+      "url": "https://arxiv.org/abs/2612.45360",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45360",
       "readTime": "2 min read",
-      "tldr": "Silicon vacancies in silicon carbide is among the most promising platforms for quantum computing and quantum sensing in solids. Owing to their quartet spin, small zero-field splitting, nonlinear Zeeman interaction, and the abundance of nearby nuclear spins, these defects can exhibit highly complex dynamics.",
+      "tldr": "In simulating dissipative flows on a quantum computer, one may expend considerable effort suppressing dissipation in the processor only to reproduce it through unitary gates and postselection. We show how kinetic transport emerges naturally in a superconducting qubit, with the hardware itself supplying the required dissipation.",
       "takeaways": [
-        "Silicon vacancies in silicon carbide is among the most promising platforms for quantum computing and quantum sensing in solids.",
-        "At high microwave powers, we uncover multi-photon driving mechanisms, zero-photon Floquet resonances at the ground-state level anticrossings, and coherent population trapping when multiple transitions are simultaneously addressed.",
-        "Our findings provide a foundation for exploiting silicon vacancies in nuclear spin-based and entanglement-enhanced sensing at low magnetic fields, as well as in emerging quantum computing schemes."
+        "We show how kinetic transport emerges naturally in a superconducting qubit, with the hardware itself supplying the required dissipation.",
+        "Experiments on IBM Chicago, together with an analysis of the underlying Lindblad dynamics, reveal a family of discrete-velocity kinetic equations in which coherent rotations implement streaming and decoherence supplies the collisions.",
+        "Remarkably, the coherence that survives each collision makes the resulting transport properties programmable."
       ],
       "matched": [
-        "quantum sensing",
-        "floquet",
-        "entanglement",
-        "spin"
+        "decoherence",
+        "coherence",
+        "qubit",
+        "measurement"
       ],
       "saved": false,
       "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
       "imageKind": "category"
     },
     {
-      "id": "arxiv-2612.32388",
+      "id": "arxiv-2612.42583",
       "edition": "morning",
-      "tag": "NV & Quantum Sensing",
-      "title": "High-Contrast, Low-Ambiguity RF Detection Using (111)-Aligned NV Ensembles in Diamond",
-      "authors": "Paul Haas, Volker Cimalla, Felix Hoffmann et al.",
+      "tag": "NMR & Spin Control",
+      "title": "Quantum Adaptive Sensing Protocol: Procedure, Simulations, and NMR demonstration",
+      "authors": "Swapnil Manna, Vishal Varma, T. S. Mahesh",
       "year": "2026",
-      "arxivId": "2612.32388",
-      "journal": "arXiv:2612.32388 [quant-ph]",
-      "url": "https://arxiv.org/abs/2612.32388",
-      "pdfUrl": "https://arxiv.org/pdf/2612.32388",
+      "arxivId": "2612.42583",
+      "journal": "arXiv:2612.42583 [quant-ph]",
+      "url": "https://arxiv.org/abs/2612.42583",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42583",
       "readTime": "2 min read",
-      "tldr": "Magnetically biased ensembles of nitrogen-vacancy (NV) centers in diamond are an emerging and promising quantum platform for broadband radio-frequency sensing. However, their performance is limited by simultaneous contributions of all four crystallographic NV axes, which degrade sensitivity and create frequency ambiguities.",
+      "tldr": "Quantum sensing has emerged as one of the most successful demonstrations of quantum technologies in the NISQ era, achieving precision measurements beyond the capabilities of classical sensing by exploiting quantum mechanical properties. However, maximal utilization of these properties requires preparation of the optimal probe state, which demands computational cost for identifying the optimal state as well as implementation cost for realizing it.",
       "takeaways": [
-        "Magnetically biased ensembles of nitrogen-vacancy (NV) centers in diamond are an emerging and promising quantum platform for broadband radio-frequency sensing.",
-        "However, their performance is limited by simultaneous contributions of all four crystallographic NV axes, which degrade sensitivity and create frequency ambiguities.",
-        "Here, we demonstrate a radio-frequency spectrum analyzer with quasi-single-axis ensemble response based on a (111)-oriented diamond facet hosting out-of-plane-oriented NV centers."
+        "Quantum sensing has emerged as one of the most successful demonstrations of quantum technologies in the NISQ era, achieving precision measurements beyond the capabilities of classical sensing by exploiting quantum mechanical properties.",
+        "Here we introduce the Quantum Adaptive Sensing PRotocol (QASPR), a simple all-quantum scheme, where the feedback from measurement outcomes is used to steer the quantum system towards states having higher quantum Fisher information.",
+        "Finally, we experimentally demonstrate the protocol on a two-qubit NMR register and show the adaptive preparation of the GHZ state for z-field sensing."
       ],
       "matched": [
-        "nv center",
-        "nitrogen-vacancy",
-        "diamond",
-        "quantum"
+        "nmr",
+        "quantum sensing",
+        "qubit",
+        "measurement"
       ],
       "saved": false,
-      "image": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=1200&q=80",
+      "image": "https://images.unsplash.com/photo-1694903110330-cc64b7e1d21d?auto=format&fit=crop&w=1200&q=80",
       "imageKind": "category"
     }
   ]
