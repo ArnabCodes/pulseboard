@@ -1,134 +1,111 @@
 {
-  "generated_at": "2026-12-28T12:43:06Z",
+  "generated_at": "2026-12-29T02:07:59Z",
   "stories": [
     {
-      "id": "news-geopolitics-20261228-897da932",
+      "id": "news-geopolitics-20261229-30dcb8c5",
+      "edition": "morning",
+      "featured": false,
+      "category": "Geopolitics & Global",
+      "source": "CBC World",
+      "readMin": 2,
+      "spectrum": "left",
+      "sourceUrl": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss",
+      "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
+      "dek": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister …",
+      "content": "Palestinians carry a stretcher along a narrow passage between rubble and damaged buildings following a reported Israeli strike in the Al-Saftawi area north of Gaza City on Saturday. (Ramez Habboub/AFP/Getty) The Associated Press Dec. 28, 2026 · Updated yesterday The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.\n\nIsrael says that it is targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional attacks.\n\nThe war began with the Hamas-led attack on southern Israel on Oct. 7, 2023, that killed around 1,200 people and in which 251 others were taken hostage, according to Israeli tallies. It was the deadliest attack inside Israel in the country's history.\n\nA ceasefire took effect in October 2025 and 1,850 Palestinians have been killed in Gaza since then, according to the Gaza Health Ministry.\n\nThe ministry, part of the Hamas-led government, is staffed by medical professionals and maintains detailed records viewed as generally reliable by United Nations agencies and independent experts. It doesn't distinguish between civilians and militants, but says women and children make up around half those killed.\n\nThe 75,000th fatality of the war was a 43-year-old nurse at Rantisi Hospital named Anwar Abu Riala who was shot on Monday in the northern part of Gaza City, according to the Health Ministry. The Israeli military did not immediately comment.\n\nIsrael's military said its troops operating in the northern Gaza Strip identified a suspect who crossed the so-called yellow line, the boundary to which Israeli troops withdrew under the ceasefire deal with Hamas, and was engaging in suspicious activity.\n\nFollowing the identification, the troops fired toward the suspect. The incident is under review, the military said.\n\nFive Israeli soldiers have been killed since the ceasefire began.\n\nEisenkot's government took office on Dec. 10 and has said that it will co-operate with the 20-point U.S. ceasefire plan for Gaza, which had stalled under the previous government. The previous prime minister, Benjamin Netanyahu, wanted Hamas disarmed before anything else, including reconstruction.\n\nEisenkot has said that Hamas must be disarmed and Gaza demilitarized in the next 18 months, and Israeli forces will be in Gaza until then \"with very significant force.\"",
+      "image": "https://i.cbc.ca/ais/92f66585-f6d1-4458-9f9b-d3f58b8b335a,1798462753395/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C209%2C4025%2C2264%29%3BResize%3D620",
+      "gallery": [
+        "https://i.cbc.ca/ais/0b8afb48-ddc9-45e7-b52b-7487117bae4b,1791418790447/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
+      ],
+      "saved": false
+    },
+    {
+      "id": "news-geopolitics-20261229-e8bf6f8f",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
       "source": "The Guardian",
-      "readMin": 3,
+      "readMin": 2,
       "spectrum": "left",
-      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-      "dek": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive.",
-      "content": "Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-thirds of its housing has been damaged or destroyed. Its environment has been so polluted by heavy metals and asbestos released during bombardment, and by rivers of sewage caused by the destruction of its wastewater system, that a joint report by Oxfam and the Conflict and Environment Observatory recently described the Gaza Strip as a “toxic wasteland” . The quantity of rubble that covers much of the territory is estimated by the UN Development Programme to be 20 times that produced by all wars globally over the last 18 years.\n\nView image in fullscreen The quantity of rubble that covers Gaza is estimated to be 20 times that produced by all wars globally over the last 18 years. Photograph: Mahmoud Issa/Reuters Seham lives in a tent made from tarpaulin, plastic sheeting and wood, which she shares with her mother, her twin sister, Reham, and her two younger brothers, Hassan and Hussein. There is no space or privacy, and little protection from the elements. Flooding has been a recurrent problem. Aid workers are expecting to see more respiratory illnesses this winter, as people are forced to wear wet clothes and sleep in damp bedding.\n\nIn the year since the nominal ceasefire between Israel and Hamas began, Israeli attacks have killed more than 1,500 Palestinians. Reconstruction hasn’t started, and Israel continues to limit shipments of aid. It categorises basic supplies such as tent poles and generators as “dual-use” items that could be exploited by Hamas, preventing humanitarian organisations from bringing them into the territory.\n\n“Daily life is so uncertain,” Seham told me when we spoke in early December. “It doesn’t feel like a ceasefire.” She started working as a journalist with her cousin Malak Tantesh, the Guardian’s former Gaza correspondent (Malak is now living in the UK, where she’s studying journalism). “There weren’t enough journalists reporting on the genocide, which is why I became one,” she says. Here, Seham explains what a typical day looks like for her.\n\nMorning Checking the death toll and searching for electricity\n\nView image in fullscreen Journalist Seham Tantesh, who lives in a tent in Gaza with her mother and three siblings. “I usually wake up about 5 or 6am. The first thing I do is reach for my phone and check the news. I look at what happened overnight – whether there were Israeli strikes; who was killed; whether there’s been any change to food supplies or aid deliveries.",
-      "image": "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8b2fbfb271e8c3e8a7afd13f119d9a4e",
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+      "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+      "dek": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions A judge in Israel has rejected an attempt to overturn a six-month administrative detention orde…",
+      "content": "Protesters outside the district court in Jerusalem call for the release of Tounsi at a previous hearing in November. Photograph: Quique Kierszenbaum/The Guardian View image in fullscreen Protesters outside the district court in Jerusalem call for the release of Tounsi at a previous hearing in November. Photograph: Quique Kierszenbaum/The Guardian Israel Israeli court upholds detention of Palestinian peace activist without trial Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions\n\nA judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him to remain detained without charges or trial in harsh conditions.\n\nThe arrest last month of Tounsi, on suspicion of a connection to a terrorist act, triggered protests from civil society groups who said his detention was part of a nationwide anti-Arab crackdown.\n\nTounsi, a 26-year-old Hebrew University student from East Jerusalem, has been deeply involved in initiatives to build better relations between Palestinian and Jewish communities in Israel .\n\nNasser Odeh, Tounsi’s lawyer, said neither Tounsi nor his legal team had been shown any evidence used to justify his continued detention.\n\nOdeh said earlier this month that Tounsi was being held under harsh conditions at Megiddo prison in northern Israel, without adequate clothing, hygiene supplies or food.\n\nOn Sunday, Daphne Barak-Erez, a supreme court judge, upheld the approval by Jerusalem district court of a six-month administrative detention order, meaning Tounsi can be held without trial or the presentation of evidence until May next year.\n\nView image in fullscreen Tounsi seen through a CCTV screen during a previous hearing in November. Photograph: Quique Kierszenbaum/The Guardian Tounsi’s detention was “not rooted in any way” in his political or social activity, Barak-Erez wrote in her judgment, adding that classified intelligence she had been shown suggested Tounsi intended to engage in “concrete military activity indicating a clear and immediate threat to regional and national security”.\n\nOdeh said Sunday’s decision “further deepens the grave infringement of [Tounsi’s] right to a fair trial, an infringement inherent in the very use of the illegitimate practice of administrative detention”.\n\nThe order to detain Tounsi was signed by Israel Katz, the defence minister in the previous government led by Benjamin Netanyahu, which was ousted after an election in October.",
+      "image": "https://i.guim.co.uk/img/media/34c1d5bee5056f33533a686d90568377eef013d6/312_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cd2caa74e6001c02c7a35cc572856b1a",
       "gallery": [
         {
-          "url": "https://i.guim.co.uk/img/media/28cb22ccdf74457f0011cb01baa60b7481e0d3c1/674_0_4583_3667/master/4583.jpg?width=445&dpr=1&s=none&crop=none",
-          "alt": "The quantity of rubble that covers Gaza is estimated to be 20 times that produced by all wars globally over the last 18 years. Photograph: Mahmoud Issa/Reuters"
+          "url": "https://i.guim.co.uk/img/media/2a24051caa6582ebbeefad68e096f0b41c2ba64b/0_0_4780_3187/master/4780.jpg?width=445&dpr=1&s=none&crop=none",
+          "alt": "Tounsi seen through a CCTV screen during a previous hearing in November. Photograph: Quique Kierszenbaum/The Guardian"
         }
       ],
       "saved": false,
-      "author": "Hettie O'Brien"
+      "author": "Jason Burke"
     },
     {
-      "id": "news-geopolitics-20261228-c5aef451",
+      "id": "news-geopolitics-20261229-41475968",
       "edition": "morning",
       "featured": false,
       "category": "Geopolitics & Global",
       "source": "BBC World",
       "readMin": 3,
       "spectrum": "center",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "dek": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "content": "Image source, AFP via Getty Images Image caption, Sheikh Hasina made her first public appearance in more than two years\n\nOusted Bangladesh prime minister Sheikh Hasina has vowed to try again after a high-stakes attempt to re-enter her country failed.\n\nShe resigned and fled to India in 2024 before crowds stormed her official residence amid mass protests over rising costs and corruption. She was sentenced to death for ordering a brutal crackdown in which the UN estimates some 1,400 people were killed.\n\nDespite warnings of imprisonment and unrest, the 79-year-old leader announced she would return. She arrived on the Indian side of the border on Monday to increased security and camera crews.\n\nBut she was barred from entering Bangladesh, she told reporters, adding: \"Why can I not be allowed to enter my own country?\"\n\nShe said the gate at the crossing was locked with a \"heavy chain\" and obstructed by containers. \"They have repeatedly filed cases against me and are now obstructing my return. Why are they stopping me?\"\n\nSpeaking of the death sentence, she said, \"I don't know why this punishment was given to me. I don't have any documents related to this case. A false case was filed and punishment was given to me.\"\n\nAminul Islam, the chief prosecutor of the International Crimes Tribunal which sentenced Hasina to death in November 2025, told Reuters on Monday that authorities would \"execute her death sentence\" if she entered Bangladesh.\n\nSheikh Hasina had earlier said she was returning to \"free Bangladesh from the grip of forces working against our nation\".\n\n\"Only in recent weeks has it become more clear that she was serious about wanting to try to return,\" says Michael Kugelman, a senior fellow at the Atlantic Council think tank, who described the situation as \"remarkable\", but also \"a bit peculiar and even perhaps absurd\".\n\nObservers believe she is testing the authority of the current government in Dhaka, which is led by Tarique Rahman and his Bangladesh Nationalist Party, and forcing her way back into the political conversation, while exposing divisions among those who united to oust her.\n\nShe still has supporters in Bangladesh who have continued to take to the streets even though her Awami League party has been banned and largely shut out of mainstream politics.\n\nPM Rahman held an emergency meeting on Monday with leaders of major political parties amid fears of widespread unrest if Hasina were to return.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "dek": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "content": "Image source, AFP via Getty Images Image caption, Sheikh Hasina waves at the Petrapole-Benapole border crossing during her dramatic attempt to return home on Monday\n\nJust when there were tentative signs of a reset with Dhaka, Sheikh Hasina's dramatic attempt to return home has threatened to derail it.\n\nThe ousted prime minister failed to cross the border on Monday, but managed to turn what might have been a question of extradition and accountability into a political spectacle - with India, once again, at its centre.\n\nStanding at the Petrapole border crossing in India, Hasina spoke to reporters twice, demanding: \"Why can I not be allowed to enter my own country?\"\n\nThe 79-year-old, who fled to India in August 2024 after a student-led uprising ended her 15-year rule, returned to the Indian side after the attempted crossing failed.\n\nBut she had made her point. Her son, Sajeeb Wazed, subsequently told Reuters that another attempt was unlikely , external until Bangladesh's government changed.\n\nImage source, AFP via Getty Images Image caption, Sheikh Hasina's attempt to enter Bangladesh was covered live by many different broadcasters and platforms around the world\n\nThe political significance of the episode lies less in the failed crossing than in the change of narrative.\n\nHasina, sentenced to death in absentia for crimes against humanity over her government's deadly crackdown on protesters , has recast herself as a leader denied the right to return home.\n\nThe UN estimates that as many as 1,400 people were killed, mostly by security forces, during the uprising. Hasina rejects the conviction as politically motivated, while her trial raised questions about due process. Bangladesh, where her Awami League party is banned, says she will be arrested if she returns and has repeatedly sought her extradition from India.\n\nYet the border drama has given her a fresh political platform.\n\n\"We've seen multiple mass uprisings in recent years with unpopular leaders ousted. What makes the Bangladesh case unique is how a chastened leader bounced back so quickly to try to return. It doesn't usually work that way,\" Michael Kugelman, a senior fellow for South Asia at the Atlantic Council, told the BBC.\n\nPerhaps the more difficult question is what India hoped to achieve.\n\nDelhi has offered no public explanation of the episode. Claims that Indian agencies scripted the drama remain unsubstantiated. But Hasina has lived in India since fleeing Dhaka, and the spectacle has inevitably drawn attention to the political space she continues to enjoy there, despite Bangladesh's demands for her extradition.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1451/live/4c9f2620-031d-11f2-b8b3-d573479f85cd.jpg",
       "gallery": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
-          "alt": "Image caption, Sheikh Hasina made her first public appearance in more than two years"
+          "url": "https://ichef.bbci.co.uk/ace/standard/1008/cpsprodpb/2e1d/live/76e200e0-02ac-11f2-842d-97e6dbca8917.jpg",
+          "alt": "Image caption, Sheikh Hasina waves at the Petrapole-Benapole border crossing during her dramatic attempt to return home on Monday"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/be14/live/221d7e70-02ae-11f2-842d-97e6dbca8917.jpg",
-          "alt": "Image caption, Protesters in Dhaka rally next to a mannequin meant to represent Sheikh Hasina"
+          "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/12ef/live/2532d6c0-0298-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Image caption, Sheikh Hasina's attempt to enter Bangladesh was covered live by many different broadcasters and platforms around the world"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
-          "alt": "Sheikh Hasina wearing black-framed glasses and a pale green floral sari draped over the head speaks into two microphones, raising one hand with fingers spread."
+          "url": "https://ichef.bbci.co.uk/ace/standard/1008/cpsprodpb/5ac6/live/a7b763a0-02b0-11f2-842d-97e6dbca8917.jpg",
+          "alt": "Image caption, Tarique Rahman had reportedly indicated an interest in visiting India in January"
         }
       ],
       "saved": false,
-      "author": "Arunoday Mukharji, Devina Gupta and Nagib Bahar",
-      "alsoCoveredBy": [
-        {
-          "outlet": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return"
-        }
-      ]
+      "author": "Soutik Biswas"
     },
     {
-      "id": "news-geopolitics-20261228-b7b98678",
-      "edition": "morning",
-      "featured": false,
-      "category": "Geopolitics & Global",
-      "source": "CBC World",
-      "readMin": 3,
-      "spectrum": "left",
-      "sourceUrl": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171?cmp=rss",
-      "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
-      "dek": "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister B…",
-      "content": "Israeli security forces confront pro-Netanyahu demonstrators blocking a highway in Tel Aviv on Saturday. (Ariel Schalit/The Associated Press) The Associated Press Dec. 26, 2026 · Updated yesterday Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.\n\nThe demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat.\n\nJust before the protest began Saturday night, Eisenkot warned against \"dangerous incitement\" and said several people had been arrested for threatening elected officials and \"plotting murder.\"\n\nA sea of shouting protesters spilled onto the Tel Aviv highway after police, who deployed 2,000 officers, had closed it. Police said 31 officers were hurt, and Associated Press journalists saw several taken away on stretchers.\n\nFireworks kept exploding, sometimes at people's feet, as midnight passed. Some demonstrators darted around police lines and danced on the littered highway before dodging blasts from a water cannon. Police said 29 were arrested.\n\nAn aerial view shows police attempting to disperse protesters with water cannons in Tel Aviv on Saturday. (Ilan Rosenberg/Reuters)\n\nShortly before the protest, police said they had arrested at least two people suspected of making threats against unspecified elected officials, including a member of parliament, the Knesset.\n\nEisenkot called the developments a \"direct and immediate threat to the stability of our society\" and said the incitement was based on lies. On Sunday, he will convene a \"special discussion,\" led by the National Security Council, on violence and incitement.\n\nNetanyahu now leads the opposition and has vowed to topple the new government. He addressed the protest from another location, repeating his unfounded accusation that the new government was co-operating with \"terror supporters.\"\n\nNetanyahu vowed to continue the struggle but said it should not be violent. He had not specifically noted the threats to Israel's Arab citizens until Thursday, when he said, \"We do not shout, 'Death to Arabs.\"'\n\nIsrael PM decries 'violent witch hunt' against Arabs as anti-government unrest intensifies\n\nThat chant has been heard at protests since the new government was sworn in on Dec. 10 after Eisenkot's coalition received outside support from Arab-led parties in a Knesset vote of confidence. Formally partnering with Arab-led parties, however, has been seen as politically risky after years of war.",
-      "image": "https://i.cbc.ca/ais/15addf7e-487c-4227-8ddc-c8048f7f07ff,1798334665893/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C66%2C5259%2C2958%29%3BResize%3D620",
-      "gallery": [
-        {
-          "url": "https://i.cbc.ca/ais/3b512c67-fd39-4ad0-964a-80f749bdffa3,1798334864528/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6500%2C4333%29%3B",
-          "alt": "An aerial view shows riot police firing water cannons at a mass of protesters."
-        },
-        {
-          "url": "https://i.cbc.ca/ais/3d22b396-0635-482b-b7ce-cafec9fb6695,1798336164984/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5616%2C3744%29%3B",
-          "alt": "A child waves a flag during a protest."
-        },
-        {
-          "url": "https://i.cbc.ca/ais/d8b59b86-ddcc-40c8-b0fe-f5ee5d1aa89c,1798335166196/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6500%2C4335%29%3B",
-          "alt": "Demonstrators gather around a burning picnic table."
-        }
-      ],
-      "saved": false,
-      "alsoCoveredBy": [
-        {
-          "outlet": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "news-tech-20261228-c6f21745",
+      "id": "news-tech-20261229-8e412fd4",
       "edition": "morning",
       "featured": false,
       "category": "Tech & AI",
       "source": "Ars Technica",
-      "readMin": 2,
+      "readMin": 3,
       "spectrum": "",
-      "sourceUrl": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "dek": "Dr.",
-      "content": "Dr. Alondra Nelson talks about how the US might handle AI regulation.\n\nShould the US regulate artificial intelligence software? And if so, to what end? It’s a question deeply tied to national politics right now, as the Trump administration’s anti-regulatory approach is running headlong into a new Congress demanding accountability. Meanwhile, states are trying to make up for the lack of federal action, and the Nvidia scandal continues to dominate the news.\n\nTo better understand the motivations behind it and how the landscape has changed since, we were lucky to have Dr. Alondra Nelson of the Institute for Advanced Study appear as a guest for a recent Ars Live discussion. Nelson served as acting director of the White House’s Office of Science and Technology Policy during the Biden administration and has remained active in debates about AI and its regulation since.\n\nWe had a wide-ranging conversation about what AI regulation might look like, what it should try to accomplish, and what’s happening at the state level in the absence of federal regulations. Many people have developed a sense of learned helplessness about AI regulation given the lack of action so far, but the discussion reminded us that things could be very different if we develop the political will to drive change.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+      "sourceUrl": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "title": "2026 was the year that AI changed security forever",
+      "dek": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "content": "The good, the bad, and the hype of AI’s role in today’s security regimens.\n\nThe biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels.\n\nMuse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them. Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent .\n\nThe breadth of Muse capabilities is dizzying. The assistant can book appointments, fill out forms, handle customer service requests, make purchases, generate images, create documents, and connect to apps and services. When a task requires a tool or app that doesn’t exist, Muse can create one on the fly.\n\nFor the assistant to do any of these things, though, it first must have authenticated access to a user’s most sensitive apps and data. That means WhatsApp, email, calendar, social media accounts, and just about any other service that connects to the Internet. Because the app runs on macOS, it also requires permissions for a broad range of operating system-restricted device resources, like writing files to disk, accessing the mic and camera, and monitoring location and calendars.\n\nThe zero-day completely left some of those default macOS protections undone. With Muse installed, any terminal command—for instance, one generated through the surprisingly effective ClickFix attack campaign —could access the token that authenticated users to their Meta account. Any installed app could do the same. With possession of the token, an attacker could divert the endpoint that processed chat transcriptions. Instead of it occurring on a Meta server, it could happen on one controlled by the attacker.\n\nWith control of the endpoint, attackers could intercept user inputs to Muse. Even worse, the attacker could control the resulting output. And because Muse has access to just about every user resource, the output had the potential to do scary things. Proof-of-concept attacks Wardle developed could perform functions like writing malicious files to disk and snapping pictures, in many cases with no indication to the user.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
       "gallery": [
         {
-          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/john-timmer-300x300.jpg",
-          "alt": "Photo of John Timmer"
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2018/10/Dang.jpg",
+          "alt": "Photo of Dan Goodin"
         }
       ],
       "saved": false,
-      "author": "John Timmer"
+      "author": "Dan Goodin"
     },
     {
-      "id": "news-quantum-20261228-77ba8278",
+      "id": "news-quantum-20261229-21c7d3f0",
       "edition": "morning",
       "featured": false,
       "category": "Quantum & Physics",
       "source": "ScienceDaily Physics",
-      "readMin": 3,
+      "readMin": 2,
       "spectrum": "",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
-      "title": "Stretching diamonds unlocks a hidden quantum power",
-      "dek": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors.",
-      "content": "Scientists have uncovered a surprising way to control the quantum behavior of tiny imperfections inside diamonds. By stretching or compressing the crystal, researchers can fine-tune the properties of these defects in remarkably predictable ways. The discovery could lay the foundation for a new generation of quantum sensors capable of detecting pressure, temperature, and other physical changes with unprecedented precision.\n\nTiny imperfections in diamond crystals, known as \"color centers,\" are becoming increasingly important in quantum technology. They have potential applications ranging from extraordinarily sensitive measuring instruments to emerging quantum communication systems. One particularly promising defect, called the silicon-vacancy (SiV) center, produces exceptionally bright and stable light, making it an attractive component for future quantum devices.\n\nAn international research team led by scientists from the Singapore University of Technology and Design (SUTD) and Yangzhou University in China set out to investigate what happens to these defects when the diamond's crystal structure is stretched or compressed. Using advanced computer simulations, the researchers examined how different mechanical forces affect the arrangement of atoms within the defect and the light it produces.\n\nThe simulations revealed that compression and stretching affect diamond defects in distinctly different ways. Under compression, the defect remains stable, preserving its original symmetrical arrangement of atoms. However, when the crystal expands by more than approximately 4%, the defect undergoes a dramatic structural change. Its original symmetry breaks down, and its atoms adopt a different configuration.\n\nThese changes in atomic structure have important consequences for how the defect interacts with light. The researchers found that both the color and intensity of the emitted light shift in a gradual, predictable manner as the crystal is stretched or compressed.\n\nThis means that the light itself could reveal how much the surrounding material has been deformed.\n\nProfessor Yunliang Yue from Yangzhou University said: \"These optical changes act like a built-in ruler. By simply measuring the light emitted from the defect, we can infer how much the material is being compressed or stretched.\"\n\nThe ability to translate physical deformation into measurable changes in light makes SiV centers particularly promising for nanoscale sensing. Because their optical properties respond continuously to changes in the surrounding crystal, these defects could potentially detect extremely small variations in pressure or strain, even within individual nanostructures.\n\nLight is not the only way these tiny imperfections respond to mechanical forces. The researchers also investigated their magnetic properties, which are important for methods such as electron spin resonance, a technique used to study the magnetic behavior of electrons.",
-      "image": "https://www.sciencedaily.com/images/1920/stretching-and-squeezing-diamond-ultra-precise-quantum-sensors.webp",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "dek": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects.",
+      "content": "Astrophysicists from The University of Hong Kong (HKU), in collaboration with a team led by Beijing Normal University (BNU), have developed a more realistic way to investigate whether dark matter behaves like waves. Their approach explores how ultralight dark matter, also known as \"fuzzy\" dark matter, might distort images of distant cosmic objects.\n\nFor the first time, researchers have used direct simulations of fuzzy dark matter waves in three spatial dimensions to predict the effects of gravitational lensing. The simulations predicted the positions of multiple images of a well-studied quasar more accurately than conventional modeling methods. The findings suggest that detailed observations of gravitational lensing could offer a powerful new way to investigate the true nature of dark matter.\n\nThe research was published in The Astrophysical Journal Letters .\n\nFor nearly a century, the identity of dark matter has remained one of the biggest unanswered questions in physics. Although it is estimated to account for 85% of all matter in the universe, dark matter cannot be seen directly because it neither emits nor absorbs nor reflects light. Instead, scientists infer its presence from the gravitational influence it exerts on visible matter and light.\n\nDark matter also has no established place in the Standard Model of particle physics. This widely accepted framework describes fundamental particles and three of the universe's four fundamental forces. It forms the scientific foundation for much of modern technology.\n\nOver the past decade, mounting astronomical evidence has raised the intriguing possibility that dark matter consists of particles with extraordinarily small masses. If these ultralight particles exist, they could collectively behave like waves, generating complex interference patterns much like those created when ocean waves overlap.\n\nThese patterns could leave detectable signatures in images produced by gravitational lensing. Predicted by Einstein's theory of gravity, this phenomenon occurs when a massive object bends light traveling from a more distant source. Under the right conditions, gravity acts like a cosmic lens, producing multiple distorted images of a single distant galaxy or quasar.\n\nThe research team, which includes Professor Jeremy Lim and Dr. Amruth Alfred from HKU's Department of Physics and The Hong Kong Institute of Astronomy and Astrophysics (HKIAA), investigated how gravitationally lensed images would appear if galaxies contained ultralight dark matter.\n\nTheir study marks the first time researchers have generated such predictions using direct computer simulations that realistically capture the intricate patterns of mass produced by interacting dark matter waves.",
+      "image": "https://www.sciencedaily.com/images/1920/lensing-schematic.webp",
       "gallery": [],
       "saved": false
     },
